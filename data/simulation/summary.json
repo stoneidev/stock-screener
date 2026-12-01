@@ -1,9 +1,9 @@
 {
   "invested_capital": 22000.0,
   "realized_pnl": 198.5883781151409,
-  "unrealized_pnl": 79.31175528695455,
-  "total_pnl": 277.90013340209543,
-  "total_return_pct": 1.2631824245549792,
+  "unrealized_pnl": 72.91736957737172,
+  "total_pnl": 271.5057476925126,
+  "total_return_pct": 1.2341170349659665,
   "num_trades": 98,
   "num_open": 12,
   "win_rate": 11.224489795918368,
