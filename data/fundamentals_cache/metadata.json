@@ -96,8 +96,8 @@
     "in_earnings_season": true
   },
   "MTZ": {
-    "last_updated": "2026-08-14T13:58:22.207621",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:31:19.539918",
+    "in_earnings_season": false
   },
   "MUFG": {
     "last_updated": "2026-11-13T20:06:11.335858",
@@ -188,8 +188,8 @@
     "in_earnings_season": true
   },
   "NGS": {
-    "last_updated": "2026-08-14T13:59:37.230140",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:32:34.440029",
+    "in_earnings_season": false
   },
   "NGVT": {
     "last_updated": "2026-11-02T22:16:45.534039",
@@ -844,8 +844,8 @@
     "in_earnings_season": true
   },
   "QUIK": {
-    "last_updated": "2026-08-14T14:07:21.749018",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:40:08.502618",
+    "in_earnings_season": false
   },
   "RAL": {
     "last_updated": "2026-11-13T20:15:08.293750",
@@ -2848,8 +2848,8 @@
     "in_earnings_season": true
   },
   "WLDN": {
-    "last_updated": "2026-08-10T14:24:31.445970",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:54:20.762012",
+    "in_earnings_season": false
   },
   "WOLF": {
     "last_updated": "2026-11-11T20:28:59.777842",
@@ -7268,8 +7268,8 @@
     "in_earnings_season": true
   },
   "MOD": {
-    "last_updated": "2026-08-14T13:57:24.189161",
-    "in_earnings_season": true
+    "last_updated": "2026-12-03T15:30:21.393805",
+    "in_earnings_season": false
   },
   "MOH": {
     "last_updated": "2026-11-13T20:05:14.308353",
@@ -7464,7 +7464,7 @@
     "in_earnings_season": true
   },
   "BWXT": {
-    "last_updated": "2026-08-18T13:07:44.889193",
+    "last_updated": "2026-12-03T15:03:50.259267",
     "in_earnings_season": false
   },
   "CAMP": {
@@ -8897,6 +8897,26 @@
   },
   "NRG": {
     "last_updated": "2026-12-02T11:14:49.246968",
+    "in_earnings_season": false
+  },
+  "AMRC": {
+    "last_updated": "2026-12-03T14:57:20.239282",
+    "in_earnings_season": false
+  },
+  "AMSC": {
+    "last_updated": "2026-12-03T14:57:24.185458",
+    "in_earnings_season": false
+  },
+  "INFQ": {
+    "last_updated": "2026-12-03T15:22:49.335603",
+    "in_earnings_season": false
+  },
+  "PBT": {
+    "last_updated": "2026-12-03T15:36:52.854821",
+    "in_earnings_season": false
+  },
+  "RIOT": {
+    "last_updated": "2026-12-03T15:41:29.515651",
     "in_earnings_season": false
   }
 }

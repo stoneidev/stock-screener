@@ -646,6 +646,23 @@
     "score": 114.3
   },
   {
+    "ticker": "OBK",
+    "signal_date": "2026-07-17",
+    "entry_date": "2026-07-20",
+    "entry_price": 52.16999816894531,
+    "exit_date": "2026-12-03",
+    "exit_price": 49.78,
+    "shares": 3.8336209894492943,
+    "cost_basis": 200.0,
+    "pnl": -9.162347145214126,
+    "pnl_pct": -4.581173572607067,
+    "exit_reason": "stop",
+    "status": "closed",
+    "stop_loss": 49.78,
+    "target": 66.08,
+    "score": 112.5
+  },
+  {
     "ticker": "PTRN",
     "signal_date": "2026-07-20",
     "entry_date": "2026-07-21",
@@ -1664,5 +1681,22 @@
     "stop_loss": 13.25,
     "target": 17.759999999999998,
     "score": 112.0
+  },
+  {
+    "ticker": "RBRK",
+    "signal_date": "2026-12-01",
+    "entry_date": "2026-12-02",
+    "entry_price": 99.5199966430664,
+    "exit_date": "2026-12-03",
+    "exit_price": 113.23,
+    "shares": 2.0096463700386797,
+    "cost_basis": 200.0,
+    "pnl": 27.55225847947972,
+    "pnl_pct": 13.776129239739854,
+    "exit_reason": "stop",
+    "status": "closed",
+    "stop_loss": 113.23,
+    "target": 151.3,
+    "score": 115.4
   }
 ]
