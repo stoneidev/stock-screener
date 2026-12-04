@@ -688,8 +688,8 @@
     "in_earnings_season": true
   },
   "PLD": {
-    "last_updated": "2026-08-14T14:05:11.730156",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T21:21:31.741911",
+    "in_earnings_season": false
   },
   "PLUS": {
     "last_updated": "2026-11-13T20:13:02.492115",
@@ -3928,8 +3928,8 @@
     "in_earnings_season": true
   },
   "ALG": {
-    "last_updated": "2026-08-14T13:23:00.936243",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T20:40:00.409722",
+    "in_earnings_season": false
   },
   "ALGM": {
     "last_updated": "2026-12-01T01:42:24.534712",
@@ -6068,8 +6068,8 @@
     "in_earnings_season": true
   },
   "GNTX": {
-    "last_updated": "2026-08-14T13:45:20.834410",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T21:02:02.610533",
+    "in_earnings_season": false
   },
   "GOLD": {
     "last_updated": "2026-11-27T21:23:38.429199",
@@ -8917,6 +8917,14 @@
   },
   "RIOT": {
     "last_updated": "2026-12-03T15:41:29.515651",
+    "in_earnings_season": false
+  },
+  "PPHC": {
+    "last_updated": "2026-12-04T21:22:06.510188",
+    "in_earnings_season": false
+  },
+  "STRF": {
+    "last_updated": "2026-12-04T21:30:33.574880",
     "in_earnings_season": false
   }
 }
