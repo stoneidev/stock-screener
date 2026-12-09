@@ -10,10 +10,10 @@
     "target": 38.43,
     "score": 112.6,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 30.360000610351562,
-    "unrealized_pnl": 2.467494778641028,
-    "unrealized_pnl_pct": 1.2337473893205164
+    "mark_date": "2026-12-08",
+    "mark_price": 30.6299991607666,
+    "unrealized_pnl": 4.2680853253276,
+    "unrealized_pnl_pct": 2.134042662663793
   },
   {
     "ticker": "WELL",
@@ -26,10 +26,10 @@
     "target": 285.32,
     "score": 112.7,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 254.49000549316406,
-    "unrealized_pnl": 29.601239535738525,
-    "unrealized_pnl_pct": 14.80061976786926
+    "mark_date": "2026-12-08",
+    "mark_price": 254.39999389648438,
+    "unrealized_pnl": 29.52003094709396,
+    "unrealized_pnl_pct": 14.760015473546972
   },
   {
     "ticker": "TMP",
@@ -42,10 +42,10 @@
     "target": 116.26,
     "score": 121.2,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 91.37999725341797,
-    "unrealized_pnl": -5.842983278957111,
-    "unrealized_pnl_pct": -2.9214916394785573
+    "mark_date": "2026-12-08",
+    "mark_price": 91.45999908447266,
+    "unrealized_pnl": -5.673001693088569,
+    "unrealized_pnl_pct": -2.8365008465442876
   },
   {
     "ticker": "CVX",
@@ -58,10 +58,10 @@
     "target": 277.72,
     "score": 115.4,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 212.02000427246094,
-    "unrealized_pnl": 0.0,
-    "unrealized_pnl_pct": 0.0
+    "mark_date": "2026-12-08",
+    "mark_price": 212.4499969482422,
+    "unrealized_pnl": 0.40561519395941387,
+    "unrealized_pnl_pct": 0.20280759697970385
   },
   {
     "ticker": "HMC",
@@ -74,10 +74,10 @@
     "target": 43.35,
     "score": 114.4,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 34.869998931884766,
-    "unrealized_pnl": 4.696209241129401,
-    "unrealized_pnl_pct": 2.348104620564695
+    "mark_date": "2026-12-08",
+    "mark_price": 34.310001373291016,
+    "unrealized_pnl": 1.4088739689848426,
+    "unrealized_pnl_pct": 0.7044369844924292
   },
   {
     "ticker": "GIC",
@@ -90,10 +90,10 @@
     "target": 53.489999999999995,
     "score": 120.4,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 45.70000076293945,
-    "unrealized_pnl": 5.024669743752985,
-    "unrealized_pnl_pct": 2.512334871876498
+    "mark_date": "2026-12-08",
+    "mark_price": 44.88999938964844,
+    "unrealized_pnl": 1.3907471774835323,
+    "unrealized_pnl_pct": 0.6953735887417656
   },
   {
     "ticker": "SMP",
@@ -106,10 +106,10 @@
     "target": 58.059999999999995,
     "score": 111.8,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 44.31999969482422,
-    "unrealized_pnl": -0.36036859596978965,
-    "unrealized_pnl_pct": -0.18018429798489777
+    "mark_date": "2026-12-08",
+    "mark_price": 43.79999923706055,
+    "unrealized_pnl": -2.7027129198121447,
+    "unrealized_pnl_pct": -1.3513564599060723
   },
   {
     "ticker": "RCEL",
@@ -122,10 +122,10 @@
     "target": 20.63,
     "score": 116.0,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 16.030000686645508,
-    "unrealized_pnl": 5.776646535854543,
-    "unrealized_pnl_pct": 2.888323267927273
+    "mark_date": "2026-12-08",
+    "mark_price": 17.290000915527344,
+    "unrealized_pnl": 21.95123235166906,
+    "unrealized_pnl_pct": 10.975616175834535
   },
   {
     "ticker": "REGN",
@@ -138,10 +138,10 @@
     "target": 1238.12,
     "score": 114.4,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 1035.22998046875,
-    "unrealized_pnl": 17.35743325817565,
-    "unrealized_pnl_pct": 8.678716629087834
+    "mark_date": "2026-12-08",
+    "mark_price": 1060.47998046875,
+    "unrealized_pnl": 22.658936589139707,
+    "unrealized_pnl_pct": 11.329468294569844
   },
   {
     "ticker": "NVRI",
@@ -154,10 +154,10 @@
     "target": 30.9,
     "score": 114.5,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 24.770000457763672,
-    "unrealized_pnl": 10.36094488515493,
-    "unrealized_pnl_pct": 5.180472442577466
+    "mark_date": "2026-12-08",
+    "mark_price": 23.719999313354492,
+    "unrealized_pnl": 1.4437374250646837,
+    "unrealized_pnl_pct": 0.7218687125323475
   },
   {
     "ticker": "RXO",
@@ -170,10 +170,10 @@
     "target": 37.19,
     "score": 113.7,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 29.549999237060547,
-    "unrealized_pnl": 7.732853740756399,
-    "unrealized_pnl_pct": 3.8664268703781923
+    "mark_date": "2026-12-08",
+    "mark_price": 29.479999542236328,
+    "unrealized_pnl": 7.2407645109001795,
+    "unrealized_pnl_pct": 3.620382255450094
   },
   {
     "ticker": "MLAB",
@@ -186,10 +186,10 @@
     "target": 176.06,
     "score": 111.2,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 140.5,
-    "unrealized_pnl": 0.24228342724597945,
-    "unrealized_pnl_pct": 0.12114171362298531
+    "mark_date": "2026-12-08",
+    "mark_price": 143.6999969482422,
+    "unrealized_pnl": 4.802957419247647,
+    "unrealized_pnl_pct": 2.4014787096238166
   },
   {
     "ticker": "EXPD",
@@ -202,10 +202,10 @@
     "target": 261.66,
     "score": 114.5,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 207.55999755859375,
-    "unrealized_pnl": -0.9303229524589898,
-    "unrealized_pnl_pct": -0.465161476229492
+    "mark_date": "2026-12-08",
+    "mark_price": 205.7100067138672,
+    "unrealized_pnl": -2.704639219237036,
+    "unrealized_pnl_pct": -1.352319609618513
   },
   {
     "ticker": "HNI",
@@ -218,9 +218,9 @@
     "target": 63.22,
     "score": 110.5,
     "status": "open",
-    "mark_date": "2026-12-07",
-    "mark_price": 50.849998474121094,
-    "unrealized_pnl": 0.0,
-    "unrealized_pnl_pct": 0.0
+    "mark_date": "2026-12-08",
+    "mark_price": 51.11000061035156,
+    "unrealized_pnl": 1.0226239686626173,
+    "unrealized_pnl_pct": 0.5113119843313196
   }
 ]

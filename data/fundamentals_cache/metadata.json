@@ -9042,5 +9042,13 @@
   "NAK": {
     "last_updated": "2026-12-08T02:22:11.034898",
     "in_earnings_season": false
+  },
+  "PPLC": {
+    "last_updated": "2026-12-09T00:09:50.102040",
+    "in_earnings_season": false
+  },
+  "TCX": {
+    "last_updated": "2026-12-09T00:19:16.236938",
+    "in_earnings_season": false
   }
 }
