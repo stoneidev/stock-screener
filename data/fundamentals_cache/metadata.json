@@ -3448,8 +3448,8 @@
     "in_earnings_season": true
   },
   "PXED": {
-    "last_updated": "2026-08-12T14:10:25.203138",
-    "in_earnings_season": true
+    "last_updated": "2026-12-10T03:31:45.758278",
+    "in_earnings_season": false
   },
   "RCI": {
     "last_updated": "2026-11-09T22:58:33.597250",
@@ -6824,8 +6824,8 @@
     "in_earnings_season": true
   },
   "KVHI": {
-    "last_updated": "2026-08-14T13:52:52.023074",
-    "in_earnings_season": true
+    "last_updated": "2026-12-10T03:18:05.539470",
+    "in_earnings_season": false
   },
   "KVUE": {
     "last_updated": "2026-10-29T18:52:17.959994",
@@ -9049,6 +9049,18 @@
   },
   "TCX": {
     "last_updated": "2026-12-09T00:19:16.236938",
+    "in_earnings_season": false
+  },
+  "FBIZ": {
+    "last_updated": "2026-12-10T03:06:48.679026",
+    "in_earnings_season": false
+  },
+  "PLBC": {
+    "last_updated": "2026-12-10T03:30:06.779079",
+    "in_earnings_season": false
+  },
+  "VNCE": {
+    "last_updated": "2026-12-10T03:44:59.844869",
     "in_earnings_season": false
   }
 }
