@@ -1,0 +1,5983 @@
+{
+  "scan_date": "2026-12-12",
+  "generated_at": "2026-12-12 06:19:24",
+  "market": {
+    "spy_phase": 1
+  },
+  "counts": {
+    "buy": 147,
+    "sell": 305
+  },
+  "buys": [
+    {
+      "rank": 1,
+      "ticker": "REGN",
+      "score": 111.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 959.99,
+      "breakout": null,
+      "risk_amount": 81.11,
+      "reward_amount": 312.33,
+      "rr_ratio": 3.85,
+      "target": 1353.4299999999998,
+      "rs_slope": 0.764,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 16.6% above 50 SMA",
+        "SMAs rising strongly (50:0.474, 200:0.140)",
+        "\ud83d\udfe2 Revenue: 3Q avg 10.4% QoQ (-7.2% \u2192 19.0% \u2192 19.2%)",
+        "\ud83d\udfe2 EPS: +35% YoY",
+        "\u2713 Inventory drawing (-35.4% QoQ - strong demand)",
+        "Volume slightly heavier on up days (ratio 1.26)",
+        "\u2713 Strong RS: 0.764 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 2,
+      "ticker": "CLMB",
+      "score": 108.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 40.76,
+      "breakout": null,
+      "risk_amount": 1.85,
+      "reward_amount": 12.78,
+      "rr_ratio": 6.89,
+      "target": 55.39,
+      "rs_slope": 0.449,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 9.9% above 50 SMA",
+        "SMAs rising strongly (50:0.760, 200:0.261)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.4% QoQ (-5.9% \u2192 -4.5% \u2192 26.5%)",
+        "\ud83d\udfe2 EPS: +72% YoY (strong earnings)",
+        "\u2713 Inventory drawing (-14.7% QoQ - strong demand)",
+        "Volume slightly heavier on up days (ratio 1.12)",
+        "\u2713 Strong RS: 0.449 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 3,
+      "ticker": "QNST",
+      "score": 108.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 19.45,
+      "breakout": null,
+      "risk_amount": 2.16,
+      "reward_amount": 6.48,
+      "rr_ratio": 3.0,
+      "target": 28.09,
+      "rs_slope": 0.962,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 19.9% above 50 SMA",
+        "SMAs rising strongly (50:0.314, 200:0.264)",
+        "\ud83d\udfe2 Revenue: 3Q avg 13.2% QoQ (20.3% \u2192 8.0% \u2192 11.4%)",
+        "\ud83d\udfe2 EPS: +262% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (1.5M vs 0.9M, ratio 1.63)",
+        "\u2713 Strong RS: 0.962 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($6.48 upside)"
+      ]
+    },
+    {
+      "rank": 4,
+      "ticker": "ASND",
+      "score": 107.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 261.25,
+      "breakout": null,
+      "risk_amount": 8.08,
+      "reward_amount": 80.8,
+      "rr_ratio": 10.0,
+      "target": 350.13,
+      "rs_slope": 0.254,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.2% above 50 SMA",
+        "SMAs rising strongly (50:0.255, 200:0.102)",
+        "\ud83d\udfe2 Revenue: 3Q avg 17.7% QoQ (15.9% \u2192 -0.4% \u2192 37.6%)",
+        "\ud83d\udfe2 EPS: +445% YoY (strong earnings)",
+        "Inventory neutral (-1.2% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.23)",
+        "\u2713 Strong RS: 0.254 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 5,
+      "ticker": "CDNA",
+      "score": 107.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 76.77,
+      "breakout": null,
+      "risk_amount": 4.4,
+      "reward_amount": 24.35,
+      "rr_ratio": 5.54,
+      "target": 105.52000000000001,
+      "rs_slope": 0.896,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.3% above 50 SMA",
+        "SMAs rising strongly (50:0.666, 200:0.757)",
+        "\ud83d\udfe2 Revenue: 3Q avg 8.8% QoQ (8.6% \u2192 12.1% \u2192 5.6%)",
+        "\ud83d\udfe2 EPS: +1067% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (31.0% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (2.0M vs 1.2M, ratio 1.63)",
+        "\u2713 Strong RS: 0.896 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 6,
+      "ticker": "APPN",
+      "score": 107.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 52.6,
+      "breakout": null,
+      "risk_amount": 2.49,
+      "reward_amount": 16.53,
+      "rr_ratio": 6.63,
+      "target": 71.62,
+      "rs_slope": 0.33,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 10.9% above 50 SMA",
+        "SMAs rising strongly (50:0.787, 200:0.483)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.2% QoQ (-0.3% \u2192 0.5% \u2192 15.4%)",
+        "\ud83d\udfe2 EPS: +70% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (1.0M vs 0.7M, ratio 1.49)",
+        "\u2713 Strong RS: 0.330 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 6.6:1 ($16.53 upside, $2.49 risk)"
+      ]
+    },
+    {
+      "rank": 7,
+      "ticker": "KIDS",
+      "score": 107.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 31.31,
+      "breakout": null,
+      "risk_amount": 1.36,
+      "reward_amount": 9.8,
+      "rr_ratio": 7.22,
+      "target": 42.47,
+      "rs_slope": 0.327,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.3% above 50 SMA",
+        "SMAs rising strongly (50:0.797, 200:0.387)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.1% QoQ (-3.6% \u2192 18.8% \u2192 3.1%)",
+        "\ud83d\udfe2 EPS: +50% YoY (strong earnings)",
+        "Inventory neutral (3.1% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.22)",
+        "\u2713 Strong RS: 0.327 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 8,
+      "ticker": "BBIO",
+      "score": 107.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 85.35,
+      "breakout": null,
+      "risk_amount": 4.51,
+      "reward_amount": 26.96,
+      "rr_ratio": 5.98,
+      "target": 116.82,
+      "rs_slope": 1.067,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 17.9% above 50 SMA",
+        "SMAs rising strongly (50:0.487, 200:0.096)",
+        "\ud83d\udfe2 Revenue: 3Q avg 32.1% QoQ (26.2% \u2192 25.3% \u2192 44.9%)",
+        "\ud83d\udfe2 EPS: +56% YoY (strong earnings)",
+        "\u26a0 Inventory building (13.0% QoQ)",
+        "Volume pattern neutral (ratio 1.02)",
+        "\u2713 Strong RS: 1.067 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 9,
+      "ticker": "AXGN",
+      "score": 106.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 58.79,
+      "breakout": null,
+      "risk_amount": 3.15,
+      "reward_amount": 18.58,
+      "rr_ratio": 5.91,
+      "target": 80.52,
+      "rs_slope": 0.832,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 25.5% above 50 SMA",
+        "SMAs rising strongly (50:0.716, 200:0.317)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 8.3% QoQ (2.6% \u2192 13.5% \u2192 8.8%)",
+        "\ud83d\udfe2 EPS: +300% YoY (strong earnings)",
+        "Inventory neutral (3.7% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.25)"
+      ]
+    },
+    {
+      "rank": 10,
+      "ticker": "TRNS",
+      "score": 104.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 101.46,
+      "breakout": null,
+      "risk_amount": 4.92,
+      "reward_amount": 31.91,
+      "rr_ratio": 6.49,
+      "target": 138.29,
+      "rs_slope": 0.676,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 11.3% above 50 SMA",
+        "SMAs rising strongly (50:0.382, 200:0.164)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.0% QoQ (6.5% \u2192 4.1% \u2192 4.5%)",
+        "\ud83d\udfe2 EPS: +79% YoY (strong earnings)",
+        "Inventory neutral (0.6% QoQ)",
+        "Volume pattern neutral (ratio 0.97)",
+        "\u2713 Strong RS: 0.676 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 11,
+      "ticker": "RYTM",
+      "score": 104.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 115.29,
+      "breakout": null,
+      "risk_amount": 10.38,
+      "reward_amount": 37.7,
+      "rr_ratio": 3.63,
+      "target": 163.37,
+      "rs_slope": 0.593,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 20.5% above 50 SMA",
+        "SMAs rising strongly (50:0.391, 200:0.088)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 17.6% QoQ (5.0% \u2192 18.5% \u2192 29.3%)",
+        "\ud83d\udfe2 EPS: +26% YoY",
+        "Inventory neutral (2.2% QoQ)",
+        "\u2713 Volume heavier on up days (0.9M vs 0.6M, ratio 1.52)"
+      ]
+    },
+    {
+      "rank": 12,
+      "ticker": "SEZL",
+      "score": 104.2,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 137.7,
+      "breakout": 139.09,
+      "risk_amount": 13.8,
+      "reward_amount": 45.45,
+      "rr_ratio": 3.29,
+      "target": 184.54000000000002,
+      "rs_slope": -0.037,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.9% above 50 SMA",
+        "SMAs rising strongly (50:0.532, 200:0.367)",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udfe2 Revenue: 3Q avg 8.7% QoQ (4.4% \u2192 10.4% \u2192 11.2%)",
+        "\ud83d\udfe2 EPS: +84% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 1.09)",
+        "Weak RS: -0.037"
+      ]
+    },
+    {
+      "rank": 13,
+      "ticker": "PRVA",
+      "score": 103.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 25.08,
+      "breakout": null,
+      "risk_amount": 1.92,
+      "reward_amount": 8.1,
+      "rr_ratio": 4.23,
+      "target": 35.1,
+      "rs_slope": 0.607,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 14.4% above 50 SMA",
+        "SMAs rising strongly (50:0.522, 200:0.084)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.7% QoQ (11.6% \u2192 4.8% \u2192 3.8%)",
+        "\ud83d\udfe2 EPS: +100% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 0.99)",
+        "\u2713 Strong RS: 0.607 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.2:1 ($8.10 upside, $1.92 risk)"
+      ]
+    },
+    {
+      "rank": 14,
+      "ticker": "RCEL",
+      "score": 102.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 15.36,
+      "breakout": null,
+      "risk_amount": 1.71,
+      "reward_amount": 5.12,
+      "rr_ratio": 3.0,
+      "target": 22.19,
+      "rs_slope": 0.561,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 10.3% above 50 SMA",
+        "SMAs rising strongly (50:0.761, 200:0.787)",
+        "\ud83d\udfe2 Revenue: 3Q avg 14.1% QoQ (9.3% \u2192 12.7% \u2192 20.3%)",
+        "\ud83d\udfe2 EPS: +57% YoY (strong earnings)",
+        "\u2713 Inventory drawing (-9.2% QoQ - strong demand)",
+        "\u26a0 Volume heavier on down days (ratio 0.25 - distribution)",
+        "\u2713 Strong RS: 0.561 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 15,
+      "ticker": "MSEX",
+      "score": 102.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 57.04,
+      "breakout": null,
+      "risk_amount": 1.91,
+      "reward_amount": 17.69,
+      "rr_ratio": 9.28,
+      "target": 76.64,
+      "rs_slope": 0.329,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.7% above 50 SMA",
+        "SMAs rising strongly (50:0.112, 200:0.056)",
+        "\ud83d\udfe2 Revenue: 3Q avg 8.7% QoQ (3.7% \u2192 15.7% \u2192 6.8%)",
+        "\ud83d\udfe2 EPS: +23% YoY",
+        "Inventory neutral (3.9% QoQ)",
+        "\u2713 Volume heavier on up days (0.3M vs 0.1M, ratio 2.70)",
+        "\u2713 Strong RS: 0.329 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 16,
+      "ticker": "ZS",
+      "score": 101.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 243.28,
+      "breakout": null,
+      "risk_amount": 14.7,
+      "reward_amount": 77.39,
+      "rr_ratio": 5.26,
+      "target": 335.37,
+      "rs_slope": 2.405,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.3% above 50 SMA",
+        "SMAs rising strongly (50:0.503, 200:0.232)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.5% QoQ (3.5% \u2192 4.3% \u2192 5.6%)",
+        "\ud83d\udfe2 EPS: +82% YoY (strong earnings)",
+        "Volume slightly heavier on up days (ratio 1.17)",
+        "\u2713 Strong RS: 2.405 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 5.3:1 ($77.39 upside, $14.70 risk)"
+      ]
+    },
+    {
+      "rank": 17,
+      "ticker": "CVCO",
+      "score": 101.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 658.48,
+      "breakout": null,
+      "risk_amount": 29.77,
+      "reward_amount": 206.48,
+      "rr_ratio": 6.94,
+      "target": 894.73,
+      "rs_slope": 0.533,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 11.7% above 50 SMA",
+        "SMAs rising strongly (50:0.480, 200:0.111)",
+        "\ud83d\udd34 Revenue: 3Q avg nan% QoQ (-5.3% \u2192 nan% \u2192 nan%)",
+        "\ud83d\udfe1 EPS: +9% YoY",
+        "\u26a0 Inventory building (5.2% QoQ)",
+        "Volume pattern neutral (ratio 1.07)",
+        "\u2713 Strong RS: 0.533 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 18,
+      "ticker": "ETON",
+      "score": 101.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 59.02,
+      "breakout": null,
+      "risk_amount": 2.83,
+      "reward_amount": 18.55,
+      "rr_ratio": 6.56,
+      "target": 80.4,
+      "rs_slope": 0.143,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.5% above 50 SMA",
+        "SMAs rising strongly (50:0.282, 200:0.604)",
+        "\ud83d\udfe2 Revenue: 3Q avg 41.0% QoQ (14.0% \u2192 54.9% \u2192 54.1%)",
+        "\ud83d\udfe2 EPS: +1614% YoY (strong earnings)",
+        "\u26a0 Inventory building (9.3% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.43 - distribution)",
+        "\u2713 Strong RS: 0.143 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 19,
+      "ticker": "HAS",
+      "score": 101.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 109.79,
+      "breakout": null,
+      "risk_amount": 9.06,
+      "reward_amount": 35.65,
+      "rr_ratio": 3.94,
+      "target": 154.5,
+      "rs_slope": 0.075,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.2% above 50 SMA",
+        "SMAs rising strongly (50:0.476, 200:0.087)",
+        "\ud83d\udfe2 Revenue: 3Q avg 7.7% QoQ (-30.8% \u2192 13.9% \u2192 40.0%)",
+        "\ud83d\udfe2 EPS: +69% YoY (strong earnings)",
+        "Inventory neutral (1.6% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.85 - distribution)",
+        "Positive RS: 0.075"
+      ]
+    },
+    {
+      "rank": 20,
+      "ticker": "DCTH",
+      "score": 100.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 19.1,
+      "breakout": null,
+      "risk_amount": 1.6,
+      "reward_amount": 6.21,
+      "rr_ratio": 3.89,
+      "target": 26.910000000000004,
+      "rs_slope": 0.324,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 19.3% above 50 SMA",
+        "SMAs rising strongly (50:0.463, 200:0.391)",
+        "\ud83d\udfe2 Revenue: 3Q avg 12.6% QoQ (0.8% \u2192 20.6% \u2192 16.6%)",
+        "\u26a0 Inventory building rapidly (19.4% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (1.0M vs 0.4M, ratio 2.35)",
+        "\u2713 Strong RS: 0.324 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.9:1 ($6.21 upside)"
+      ]
+    },
+    {
+      "rank": 21,
+      "ticker": "AMPH",
+      "score": 100.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 28.11,
+      "breakout": null,
+      "risk_amount": 0.87,
+      "reward_amount": 8.69,
+      "rr_ratio": 10.0,
+      "target": 37.67,
+      "rs_slope": 0.173,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.3% above 50 SMA",
+        "SMAs rising strongly (50:0.368, 200:0.026)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.6% QoQ (-6.5% \u2192 7.4% \u2192 12.9%)",
+        "\ud83d\udfe2 EPS: +135% YoY (strong earnings)",
+        "Inventory neutral (-3.3% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.12)",
+        "\u2713 Strong RS: 0.173 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 22,
+      "ticker": "CHYM",
+      "score": 100.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 32.82,
+      "breakout": null,
+      "risk_amount": 1.02,
+      "reward_amount": 10.15,
+      "rr_ratio": 10.0,
+      "target": 43.99,
+      "rs_slope": 0.644,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.0% above 50 SMA",
+        "SMAs rising strongly (50:0.244, 200:0.260)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.4% QoQ (8.6% \u2192 3.5% \u2192 7.2%)",
+        "\ud83d\udfe2 EPS: +173% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.79 - distribution)",
+        "\u2713 Strong RS: 0.644 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($10.15 upside, $1.02 risk)"
+      ]
+    },
+    {
+      "rank": 23,
+      "ticker": "PSMT",
+      "score": 100.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 170.27,
+      "breakout": 176.3,
+      "risk_amount": 10.54,
+      "reward_amount": 54.24,
+      "rr_ratio": 5.15,
+      "target": 230.54000000000002,
+      "rs_slope": 0.458,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.5% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe2 VCP Breakout (5 contractions) (volume confirmed)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.2% QoQ (8.2% \u2192 -0.9% \u2192 2.3%)",
+        "\ud83d\udfe1 EPS: +19% YoY",
+        "Inventory neutral (-0.9% QoQ)",
+        "\u2713 Volume heavier on up days (0.3M vs 0.2M, ratio 1.73)"
+      ]
+    },
+    {
+      "rank": 24,
+      "ticker": "ABNB",
+      "score": 99.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 174.64,
+      "breakout": null,
+      "risk_amount": 14.97,
+      "reward_amount": 56.88,
+      "rr_ratio": 3.8,
+      "target": 246.48999999999998,
+      "rs_slope": 0.357,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.2% above 50 SMA",
+        "SMAs rising strongly (50:0.186, 200:0.186)",
+        "\ud83d\udfe2 Revenue: 3Q avg 22.0% QoQ (-3.6% \u2192 34.7% \u2192 35.0%)",
+        "\ud83d\udfe2 EPS: +43% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.85 - distribution)",
+        "\u2713 Strong RS: 0.357 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.8:1 ($56.88 upside)"
+      ]
+    },
+    {
+      "rank": 25,
+      "ticker": "PMTS",
+      "score": 99.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 25.62,
+      "breakout": null,
+      "risk_amount": 1.45,
+      "reward_amount": 8.12,
+      "rr_ratio": 5.61,
+      "target": 35.19,
+      "rs_slope": 0.555,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.9% above 50 SMA",
+        "SMAs rising strongly (50:0.119, 200:0.340)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.2% QoQ (-3.9% \u2192 1.4% \u2192 6.2%)",
+        "\ud83d\udfe2 EPS: +116% YoY (strong earnings)",
+        "Inventory neutral (2.5% QoQ)",
+        "\u2713 Volume heavier on up days (0.3M vs 0.1M, ratio 3.46)",
+        "\u2713 Strong RS: 0.555 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 26,
+      "ticker": "JAKK",
+      "score": 99.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 31.41,
+      "breakout": null,
+      "risk_amount": 2.24,
+      "reward_amount": 10.1,
+      "rr_ratio": 4.51,
+      "target": 43.75,
+      "rs_slope": -0.345,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.1% above 50 SMA",
+        "SMAs rising strongly (50:0.586, 200:0.312)",
+        "\ud83d\udfe2 Revenue: 3Q avg 32.3% QoQ (-16.1% \u2192 30.5% \u2192 82.6%)",
+        "\ud83d\udfe2 EPS: +43% YoY",
+        "\u26a0 Inventory building (9.4% QoQ)",
+        "\u2713 Volume heavier on up days (0.1M vs 0.1M, ratio 1.78)",
+        "\u26a0 Declining RS: -0.345 (underperforming SPY)"
+      ]
+    },
+    {
+      "rank": 27,
+      "ticker": "AVPT",
+      "score": 99.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 16.97,
+      "breakout": null,
+      "risk_amount": 0.64,
+      "reward_amount": 5.28,
+      "rr_ratio": 8.25,
+      "target": 22.89,
+      "rs_slope": 0.79,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.3% above 50 SMA",
+        "SMAs rising strongly (50:0.557, 200:0.286)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.6% QoQ (2.2% \u2192 6.2% \u2192 5.3%)",
+        "\ud83d\udfe2 EPS: +33% YoY",
+        "\u2713 Volume heavier on up days (2.4M vs 1.8M, ratio 1.36)",
+        "\u2713 Strong RS: 0.790 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 8.3:1 ($5.28 upside, $0.64 risk)"
+      ]
+    },
+    {
+      "rank": 28,
+      "ticker": "GEN",
+      "score": 99.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 29.34,
+      "breakout": null,
+      "risk_amount": 1.98,
+      "reward_amount": 9.4,
+      "rr_ratio": 4.75,
+      "target": 40.72,
+      "rs_slope": 0.552,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.5% above 50 SMA",
+        "SMAs rising strongly (50:0.245, 200:0.159)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.4% QoQ (3.5% \u2192 4.1% \u2192 2.5%)",
+        "\ud83d\udfe2 EPS: +129% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 1.02)",
+        "\u2713 Strong RS: 0.552 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.8:1 ($9.40 upside, $1.98 risk)"
+      ]
+    },
+    {
+      "rank": 29,
+      "ticker": "SBGI",
+      "score": 98.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 15.18,
+      "breakout": null,
+      "risk_amount": 1.48,
+      "reward_amount": 5.0,
+      "rr_ratio": 3.38,
+      "target": 21.66,
+      "rs_slope": 1.038,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 19.6% above 50 SMA",
+        "SMAs rising strongly (50:0.356, 200:0.073)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.3% QoQ (-3.5% \u2192 4.1% \u2192 6.3%)",
+        "\ud83d\udfe2 EPS: +3100% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (0.9M vs 0.6M, ratio 1.48)",
+        "\u2713 Strong RS: 1.038 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.4:1 ($5.00 upside)"
+      ]
+    },
+    {
+      "rank": 30,
+      "ticker": "RELY",
+      "score": 98.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 23.2,
+      "breakout": null,
+      "risk_amount": 2.14,
+      "reward_amount": 7.6,
+      "rr_ratio": 3.55,
+      "target": 32.94,
+      "rs_slope": 1.188,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.2% above 50 SMA",
+        "SMAs rising strongly (50:0.059, 200:0.199)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.9% QoQ (2.4% \u2192 9.4% \u2192 3.0%)",
+        "\ud83d\udfe2 EPS: +650% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (3.4M vs 2.3M, ratio 1.48)",
+        "\u2713 Strong RS: 1.188 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.5:1 ($7.60 upside)"
+      ]
+    },
+    {
+      "rank": 31,
+      "ticker": "FENC",
+      "score": 97.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 13.63,
+      "breakout": null,
+      "risk_amount": 1.51,
+      "reward_amount": 4.54,
+      "rr_ratio": 3.0,
+      "target": 19.68,
+      "rs_slope": 1.16,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 27.8% above 50 SMA",
+        "SMAs rising strongly (50:0.590, 200:0.305)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 12.8% QoQ (10.6% \u2192 9.7% \u2192 18.3%)",
+        "\ud83d\udfe2 EPS: +145% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (27.9% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (0.4M vs 0.2M, ratio 2.10)"
+      ]
+    },
+    {
+      "rank": 32,
+      "ticker": "NBIX",
+      "score": 96.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 161.64,
+      "breakout": null,
+      "risk_amount": 5.0,
+      "reward_amount": 49.99,
+      "rr_ratio": 10.0,
+      "target": 216.63,
+      "rs_slope": 0.342,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.2% above 50 SMA",
+        "SMAs rising strongly (50:0.243, 200:0.109)",
+        "\ud83d\udfe2 Revenue: 3Q avg 12.0% QoQ (1.1% \u2192 17.7% \u2192 17.1%)",
+        "\ud83d\udd34 EPS: -4% YoY",
+        "\u2713 Inventory drawing (-36.6% QoQ - strong demand)",
+        "Volume slightly heavier on up days (ratio 1.24)",
+        "\u2713 Strong RS: 0.342 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 33,
+      "ticker": "CRVL",
+      "score": 96.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 84.9,
+      "breakout": null,
+      "risk_amount": 4.52,
+      "reward_amount": 26.83,
+      "rr_ratio": 5.94,
+      "target": 116.25,
+      "rs_slope": 0.34,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.6% above 50 SMA",
+        "SMAs rising strongly (50:0.467, 200:0.318)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.3% QoQ (5.5% \u2192 4.6% \u2192 2.8%)",
+        "\ud83d\udfe2 EPS: +24% YoY",
+        "\u2713 Volume heavier on up days (0.3M vs 0.1M, ratio 2.60)",
+        "\u2713 Strong RS: 0.340 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 5.9:1 ($26.83 upside, $4.52 risk)"
+      ]
+    },
+    {
+      "rank": 34,
+      "ticker": "IDXX",
+      "score": 96.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 689.26,
+      "breakout": null,
+      "risk_amount": 21.32,
+      "reward_amount": 213.17,
+      "rr_ratio": 10.0,
+      "target": 923.75,
+      "rs_slope": 0.312,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.0% above 50 SMA",
+        "SMAs rising strongly (50:0.645, 200:0.061)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.7% QoQ (4.6% \u2192 6.6% \u2192 -0.2%)",
+        "\ud83d\udfe1 EPS: +18% YoY",
+        "Inventory neutral (-0.2% QoQ)",
+        "Volume pattern neutral (ratio 1.05)",
+        "\u2713 Strong RS: 0.312 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 35,
+      "ticker": "CMCO",
+      "score": 95.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 18.14,
+      "breakout": null,
+      "risk_amount": 1.11,
+      "reward_amount": 5.78,
+      "rr_ratio": 5.2,
+      "target": 25.03,
+      "rs_slope": 0.17,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 9.0% above 50 SMA",
+        "SMAs rising strongly (50:0.397, 200:-0.025)",
+        "\ud83d\udfe2 Revenue: 3Q avg 30.7% QoQ (69.3% \u2192 21.4% \u2192 1.5%)",
+        "\ud83d\udd34 EPS: -575% YoY",
+        "Inventory neutral (1.6% QoQ)",
+        "\u2713 Volume heavier on up days (0.4M vs 0.2M, ratio 1.63)",
+        "\u2713 Strong RS: 0.170 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 36,
+      "ticker": "BOOM",
+      "score": 95.6,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 7.19,
+      "breakout": null,
+      "risk_amount": 0.8,
+      "reward_amount": 2.4,
+      "rr_ratio": 3.0,
+      "target": 10.39,
+      "rs_slope": 0.863,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 15.1% above 50 SMA",
+        "SMAs rising strongly (50:0.386, 200:-0.066)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.8% QoQ (-5.5% \u2192 15.8% \u2192 10.1%)",
+        "\ud83d\udfe2 EPS: +690% YoY (strong earnings)",
+        "Inventory neutral (3.0% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.25 - distribution)",
+        "\u2713 Strong RS: 0.863 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 37,
+      "ticker": "PANL",
+      "score": 95.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 8.32,
+      "breakout": null,
+      "risk_amount": 0.32,
+      "reward_amount": 2.59,
+      "rr_ratio": 8.1,
+      "target": 11.23,
+      "rs_slope": 0.568,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.3% above 50 SMA",
+        "SMAs rising strongly (50:0.106, 200:0.010)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.5% QoQ (-7.2% \u2192 9.7% \u2192 17.1%)",
+        "\ud83d\udfe2 EPS: +211% YoY (strong earnings)",
+        "\u26a0 Inventory building (14.9% QoQ)",
+        "\u2713 Volume heavier on up days (0.5M vs 0.3M, ratio 1.36)",
+        "\u2713 Strong RS: 0.568 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 38,
+      "ticker": "NDSN",
+      "score": 94.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 316.21,
+      "breakout": 325.78,
+      "risk_amount": 9.78,
+      "reward_amount": 97.8,
+      "rr_ratio": 10.0,
+      "target": 423.58,
+      "rs_slope": 0.302,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.1% above 50 SMA",
+        "SMAs rising strongly (50:0.058, 200:0.062)",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.4% QoQ (-11.0% \u2192 10.7% \u2192 10.4%)",
+        "\ud83d\udfe2 EPS: +23% YoY",
+        "Inventory neutral (0.3% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.13)"
+      ]
+    },
+    {
+      "rank": 39,
+      "ticker": "MGNI",
+      "score": 94.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 28.03,
+      "breakout": null,
+      "risk_amount": 3.11,
+      "reward_amount": 9.34,
+      "rr_ratio": 3.0,
+      "target": 40.480000000000004,
+      "rs_slope": 0.812,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 19.5% above 50 SMA",
+        "SMAs rising strongly (50:0.283, 200:0.425)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.1% QoQ (-20.0% \u2192 17.3% \u2192 5.9%)",
+        "\ud83d\udfe2 EPS: +77% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (4.0M vs 2.6M, ratio 1.57)",
+        "\u2713 Strong RS: 0.812 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($9.34 upside)"
+      ]
+    },
+    {
+      "rank": 40,
+      "ticker": "SBC",
+      "score": 94.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 5.78,
+      "breakout": null,
+      "risk_amount": 0.64,
+      "reward_amount": 1.93,
+      "rr_ratio": 3.0,
+      "target": 8.35,
+      "rs_slope": 0.367,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 13.2% above 50 SMA",
+        "SMAs rising strongly (50:0.509, 200:0.200)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.8% QoQ (-8.7% \u2192 8.8% \u2192 14.2%)",
+        "\ud83d\udfe2 EPS: +400% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (28.2% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (0.7M vs 0.3M, ratio 2.50)",
+        "\u2713 Strong RS: 0.367 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 41,
+      "ticker": "BRZE",
+      "score": 94.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 45.15,
+      "breakout": null,
+      "risk_amount": 1.4,
+      "reward_amount": 13.96,
+      "rr_ratio": 10.0,
+      "target": 60.51,
+      "rs_slope": 0.128,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 11.0% above 50 SMA",
+        "SMAs rising strongly (50:1.136, 200:0.532)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.0% QoQ (7.5% \u2192 2.8% \u2192 7.7%)",
+        "\ud83d\udfe2 EPS: +35% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.86 - distribution)",
+        "\u2713 Strong RS: 0.128 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($13.96 upside, $1.40 risk)"
+      ]
+    },
+    {
+      "rank": 42,
+      "ticker": "INSM",
+      "score": 93.3,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 164.99,
+      "breakout": null,
+      "risk_amount": 5.1,
+      "reward_amount": 51.03,
+      "rr_ratio": 10.0,
+      "target": 221.12,
+      "rs_slope": 1.928,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 36.0% above 50 SMA",
+        "SMAs rising strongly (50:0.702, 200:0.040)",
+        "\u26a0 Over-extended: 36.0% above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 26.1% QoQ (16.0% \u2192 39.1% \u2192 23.3%)",
+        "\ud83d\udfe2 EPS: +74% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (15.1% QoQ - demand concern)",
+        "Volume pattern neutral (ratio 0.91)"
+      ]
+    },
+    {
+      "rank": 43,
+      "ticker": "CVLT",
+      "score": 93.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 159.19,
+      "breakout": null,
+      "risk_amount": 10.11,
+      "reward_amount": 50.79,
+      "rr_ratio": 5.02,
+      "target": 220.09,
+      "rs_slope": 1.179,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.3% above 50 SMA",
+        "SMAs rising strongly (50:0.244, 200:0.302)",
+        "\ud83d\udd34 Revenue: 3Q avg -0.2% QoQ (-0.7% \u2192 0.8% \u2192 -0.6%)",
+        "\ud83d\udfe2 EPS: +109% YoY (strong earnings)",
+        "Volume slightly heavier on up days (ratio 1.22)",
+        "\u2713 Strong RS: 1.179 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 5.0:1 ($50.79 upside, $10.11 risk)"
+      ]
+    },
+    {
+      "rank": 44,
+      "ticker": "EXLS",
+      "score": 92.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 42.92,
+      "breakout": null,
+      "risk_amount": 1.33,
+      "reward_amount": 13.27,
+      "rr_ratio": 10.0,
+      "target": 57.519999999999996,
+      "rs_slope": 0.489,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.8% above 50 SMA",
+        "SMAs rising strongly (50:0.452, 200:0.202)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.3% QoQ (5.1% \u2192 4.3% \u2192 6.6%)",
+        "\ud83d\udfe2 EPS: +25% YoY",
+        "Volume pattern neutral (ratio 1.04)",
+        "\u2713 Strong RS: 0.489 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($13.27 upside, $1.33 risk)"
+      ]
+    },
+    {
+      "rank": 45,
+      "ticker": "FOX",
+      "score": 92.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 58.28,
+      "breakout": 60.88,
+      "risk_amount": 4.91,
+      "reward_amount": 18.96,
+      "rr_ratio": 3.86,
+      "target": 79.84,
+      "rs_slope": 0.563,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.3% above 50 SMA",
+        "SMAs rising strongly (50:0.067, 200:0.050)",
+        "\ud83d\udfe1 VCP Breakout (3 contractions) (low volume)",
+        "\ud83d\udd34 Revenue: 3Q avg -3.0% QoQ (-22.9% \u2192 5.5% \u2192 8.5%)",
+        "\ud83d\udfe2 EPS: +67% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (41.5% QoQ - demand concern)",
+        "Volume pattern neutral (ratio 0.95)"
+      ]
+    },
+    {
+      "rank": 46,
+      "ticker": "CRAI",
+      "score": 92.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 222.98,
+      "breakout": null,
+      "risk_amount": 10.0,
+      "reward_amount": 69.89,
+      "rr_ratio": 6.99,
+      "target": 302.87,
+      "rs_slope": 0.795,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 14.9% above 50 SMA",
+        "SMAs rising strongly (50:0.681, 200:0.187)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.0% QoQ (2.0% \u2192 4.9% \u2192 1.9%)",
+        "\ud83d\udfe2 EPS: +27% YoY",
+        "Volume pattern neutral (ratio 1.00)",
+        "\u2713 Strong RS: 0.795 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 7.0:1 ($69.89 upside, $10.00 risk)"
+      ]
+    },
+    {
+      "rank": 47,
+      "ticker": "EXPO",
+      "score": 92.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 89.12,
+      "breakout": null,
+      "risk_amount": 4.16,
+      "reward_amount": 27.98,
+      "rr_ratio": 6.73,
+      "target": 121.26,
+      "rs_slope": 0.478,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 13.3% above 50 SMA",
+        "SMAs rising strongly (50:0.637, 200:0.156)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.7% QoQ (12.8% \u2192 3.2% \u2192 1.2%)",
+        "\ud83d\udfe1 EPS: +16% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.76 - distribution)",
+        "\u2713 Strong RS: 0.478 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 6.7:1 ($27.98 upside, $4.16 risk)"
+      ]
+    },
+    {
+      "rank": 48,
+      "ticker": "NAVN",
+      "score": 92.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 28.99,
+      "breakout": null,
+      "risk_amount": 3.22,
+      "reward_amount": 9.66,
+      "rr_ratio": 3.0,
+      "target": 41.870000000000005,
+      "rs_slope": 1.614,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 22.6% above 50 SMA",
+        "SMAs rising strongly (50:0.542, 200:0.427)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.9% QoQ (-8.7% \u2192 23.8% \u2192 5.7%)",
+        "\ud83d\udfe2 EPS: +29% YoY",
+        "\u2713 Volume heavier on up days (11.8M vs 5.5M, ratio 2.14)",
+        "\u2713 Strong RS: 1.614 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 49,
+      "ticker": "FOXA",
+      "score": 92.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 65.23,
+      "breakout": 68.3,
+      "risk_amount": 5.24,
+      "reward_amount": 21.14,
+      "rr_ratio": 4.04,
+      "target": 89.44,
+      "rs_slope": 0.546,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.0% above 50 SMA",
+        "SMAs rising strongly (50:0.062, 200:0.056)",
+        "\ud83d\udfe1 VCP Breakout (2 contractions) (low volume)",
+        "\ud83d\udd34 Revenue: 3Q avg -3.0% QoQ (-22.9% \u2192 5.5% \u2192 8.5%)",
+        "\ud83d\udfe2 EPS: +67% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (41.5% QoQ - demand concern)",
+        "\u26a0 Volume heavier on down days (ratio 0.83 - distribution)"
+      ]
+    },
+    {
+      "rank": 50,
+      "ticker": "GDYN",
+      "score": 92.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 13.94,
+      "breakout": null,
+      "risk_amount": 0.6,
+      "reward_amount": 4.36,
+      "rr_ratio": 7.27,
+      "target": 18.9,
+      "rs_slope": 0.861,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 25.4% above 50 SMA",
+        "SMAs rising strongly (50:1.209, 200:0.483)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.5% QoQ (-1.9% \u2192 3.9% \u2192 5.7%)",
+        "\ud83d\udfe2 EPS: +700% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 0.95)",
+        "\u2713 Strong RS: 0.861 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 51,
+      "ticker": "VCEL",
+      "score": 91.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 58.81,
+      "breakout": null,
+      "risk_amount": 2.74,
+      "reward_amount": 18.46,
+      "rr_ratio": 6.75,
+      "target": 80.01,
+      "rs_slope": 0.548,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 21.4% above 50 SMA",
+        "SMAs rising strongly (50:0.907, 200:0.300)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udd34 Revenue: 3Q avg -1.0% QoQ (-26.4% \u2192 13.2% \u2192 10.2%)",
+        "\ud83d\udfe2 EPS: +170% YoY (strong earnings)",
+        "\u2713 Inventory drawing (-7.2% QoQ - strong demand)",
+        "\u26a0 Volume heavier on down days (ratio 0.77 - distribution)"
+      ]
+    },
+    {
+      "rank": 52,
+      "ticker": "TENB",
+      "score": 91.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 47.55,
+      "breakout": null,
+      "risk_amount": 5.28,
+      "reward_amount": 15.85,
+      "rr_ratio": 3.0,
+      "target": 68.67999999999999,
+      "rs_slope": 1.966,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 17.4% above 50 SMA",
+        "SMAs rising strongly (50:0.663, 200:0.449)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.0% QoQ (0.6% \u2192 2.5% \u2192 2.9%)",
+        "\ud83d\udfe2 EPS: +400% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 1.09)",
+        "\u2713 Strong RS: 1.966 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($15.85 upside)"
+      ]
+    },
+    {
+      "rank": 53,
+      "ticker": "ICUI",
+      "score": 91.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 164.7,
+      "breakout": 168.81,
+      "risk_amount": 5.09,
+      "reward_amount": 50.94,
+      "rr_ratio": 10.0,
+      "target": 219.75,
+      "rs_slope": -0.298,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.6% above 50 SMA",
+        "SMAs rising strongly (50:0.169, 200:0.076)",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.2% QoQ (-1.9% \u2192 4.0% \u2192 1.6%)",
+        "\ud83d\udfe2 EPS: +864% YoY (strong earnings)",
+        "Inventory neutral (-0.0% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.19)"
+      ]
+    },
+    {
+      "rank": 54,
+      "ticker": "LMRI",
+      "score": 91.4,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 14.01,
+      "breakout": null,
+      "risk_amount": 1.0,
+      "reward_amount": 4.5,
+      "rr_ratio": 4.5,
+      "target": 19.509999999999998,
+      "rs_slope": 0.225,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 16.8% above 50 SMA",
+        "SMAs rising strongly (50:0.612, 200:0.048)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.8% QoQ (3.4% \u2192 -5.7% \u2192 4.6%)",
+        "\ud83d\udfe2 EPS: +137% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 0.91)",
+        "\u2713 Strong RS: 0.225 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.5:1 ($4.50 upside, $1.00 risk)"
+      ]
+    },
+    {
+      "rank": 55,
+      "ticker": "WMG",
+      "score": 91.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 31.64,
+      "breakout": null,
+      "risk_amount": 2.07,
+      "reward_amount": 10.11,
+      "rr_ratio": 4.89,
+      "target": 43.82,
+      "rs_slope": 0.338,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.1% above 50 SMA",
+        "SMAs rising strongly (50:0.336, 200:0.076)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.1% QoQ (-1.5% \u2192 -5.9% \u2192 7.6%)",
+        "\ud83d\udfe2 EPS: +1367% YoY (strong earnings)",
+        "\u26a0 Inventory building (6.2% QoQ)",
+        "Volume pattern neutral (ratio 0.99)",
+        "\u2713 Strong RS: 0.338 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 56,
+      "ticker": "BMRN",
+      "score": 91.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 63.98,
+      "breakout": null,
+      "risk_amount": 4.11,
+      "reward_amount": 20.43,
+      "rr_ratio": 4.97,
+      "target": 88.52000000000001,
+      "rs_slope": 0.866,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 14.6% above 50 SMA",
+        "SMAs rising strongly (50:0.057, 200:0.043)",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.8% QoQ (-12.4% \u2192 29.2% \u2192 3.5%)",
+        "\ud83d\udd34 EPS: -294% YoY",
+        "Inventory neutral (0.8% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.19)",
+        "\u2713 Strong RS: 0.866 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 57,
+      "ticker": "FWONA",
+      "score": 91.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 101.02,
+      "breakout": null,
+      "risk_amount": 8.83,
+      "reward_amount": 32.95,
+      "rr_ratio": 3.73,
+      "target": 142.8,
+      "rs_slope": 0.472,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 15.4% above 50 SMA",
+        "SMAs rising strongly (50:0.389, 200:0.146)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.3% QoQ (-55.8% \u2192 31.4% \u2192 31.3%)",
+        "\ud83d\udfe2 EPS: +79% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.45 - distribution)",
+        "\u2713 Strong RS: 0.472 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.7:1 ($32.95 upside)"
+      ]
+    },
+    {
+      "rank": 58,
+      "ticker": "BIIB",
+      "score": 90.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 271.66,
+      "breakout": null,
+      "risk_amount": 30.18,
+      "reward_amount": 90.55,
+      "rr_ratio": 3.0,
+      "target": 392.39000000000004,
+      "rs_slope": 1.343,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 19.2% above 50 SMA",
+        "SMAs rising strongly (50:0.424, 200:0.192)",
+        "\ud83d\udfe2 Revenue: 3Q avg 7.2% QoQ (8.7% \u2192 10.4% \u2192 2.5%)",
+        "\ud83d\udd34 EPS: -104% YoY",
+        "\u2713 Inventory drawing (-6.7% QoQ - strong demand)",
+        "Volume slightly heavier on up days (ratio 1.21)",
+        "\u2713 Strong RS: 1.343 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 59,
+      "ticker": "ITRI",
+      "score": 90.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 97.81,
+      "breakout": null,
+      "risk_amount": 3.03,
+      "reward_amount": 30.25,
+      "rr_ratio": 10.0,
+      "target": 131.09,
+      "rs_slope": 0.528,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.5% above 50 SMA",
+        "SMAs rising strongly (50:0.208, 200:0.012)",
+        "\ud83d\udd34 Revenue: 3Q avg nan% QoQ (2.7% \u2192 nan% \u2192 nan%)",
+        "\ud83d\udfe1 EPS: +14% YoY",
+        "\u26a0 Inventory building rapidly (17.1% QoQ - demand concern)",
+        "Volume slightly heavier on up days (ratio 1.13)",
+        "\u2713 Strong RS: 0.528 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 60,
+      "ticker": "AEYE",
+      "score": 90.2,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 11.79,
+      "breakout": null,
+      "risk_amount": 0.81,
+      "reward_amount": 3.78,
+      "rr_ratio": 4.67,
+      "target": 16.38,
+      "rs_slope": 1.004,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 15.7% above 50 SMA",
+        "SMAs rising strongly (50:1.118, 200:0.365)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.5% QoQ (0.6% \u2192 1.5% \u2192 2.3%)",
+        "\ud83d\udfe2 EPS: +300% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.43 - distribution)",
+        "\u2713 Strong RS: 1.004 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.7:1 ($3.78 upside, $0.81 risk)"
+      ]
+    },
+    {
+      "rank": 61,
+      "ticker": "FWONK",
+      "score": 90.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 104.99,
+      "breakout": null,
+      "risk_amount": 7.42,
+      "reward_amount": 33.72,
+      "rr_ratio": 4.54,
+      "target": 146.13,
+      "rs_slope": 0.396,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 11.3% above 50 SMA",
+        "SMAs rising strongly (50:0.277, 200:0.115)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.3% QoQ (-55.8% \u2192 31.4% \u2192 31.3%)",
+        "\ud83d\udfe2 EPS: +79% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.50 - distribution)",
+        "\u2713 Strong RS: 0.396 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.5:1 ($33.72 upside, $7.42 risk)"
+      ]
+    },
+    {
+      "rank": 62,
+      "ticker": "SBRA",
+      "score": 89.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 20.59,
+      "breakout": null,
+      "risk_amount": 1.17,
+      "reward_amount": 6.53,
+      "rr_ratio": 5.56,
+      "target": 28.29,
+      "rs_slope": 0.584,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.1% above 50 SMA",
+        "SMAs rising strongly (50:0.147, 200:0.065)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.6% QoQ (4.6% \u2192 6.4% \u2192 5.8%)",
+        "\ud83d\udfe2 EPS: +22% YoY",
+        "Volume pattern neutral (ratio 1.09)",
+        "\u2713 Strong RS: 0.584 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 5.6:1 ($6.53 upside, $1.17 risk)"
+      ]
+    },
+    {
+      "rank": 63,
+      "ticker": "SIBN",
+      "score": 89.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 23.4,
+      "breakout": null,
+      "risk_amount": 1.58,
+      "reward_amount": 7.49,
+      "rr_ratio": 4.75,
+      "target": 32.47,
+      "rs_slope": 0.487,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 10.0% above 50 SMA",
+        "SMAs rising strongly (50:0.590, 200:0.272)",
+        "\ud83d\udd34 Revenue: 3Q avg -0.2% QoQ (-6.7% \u2192 6.5% \u2192 -0.5%)",
+        "\ud83d\udfe2 EPS: +27% YoY",
+        "\u26a0 Inventory building (10.3% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.14)",
+        "\u2713 Strong RS: 0.487 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 64,
+      "ticker": "NRC",
+      "score": 89.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 24.68,
+      "breakout": null,
+      "risk_amount": 1.16,
+      "reward_amount": 7.75,
+      "rr_ratio": 6.69,
+      "target": 33.59,
+      "rs_slope": 0.302,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.7% above 50 SMA",
+        "SMAs rising strongly (50:0.436, 200:0.313)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.0% QoQ (-1.1% \u2192 1.7% \u2192 8.5%)",
+        "\ud83d\udfe1 EPS: +17% YoY",
+        "Volume slightly heavier on up days (ratio 1.19)",
+        "\u2713 Strong RS: 0.302 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 6.7:1 ($7.75 upside, $1.16 risk)"
+      ]
+    },
+    {
+      "rank": 65,
+      "ticker": "IBEX",
+      "score": 88.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 57.2,
+      "breakout": null,
+      "risk_amount": 4.91,
+      "reward_amount": 18.63,
+      "rr_ratio": 3.8,
+      "target": 80.74,
+      "rs_slope": 0.785,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 21.5% above 50 SMA",
+        "SMAs rising strongly (50:0.726, 200:0.379)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.2% QoQ (0.1% \u2192 -0.1% \u2192 6.7%)",
+        "\ud83d\udfe2 EPS: +21% YoY",
+        "\u2713 Volume heavier on up days (0.3M vs 0.1M, ratio 2.21)",
+        "\u2713 Strong RS: 0.785 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 66,
+      "ticker": "LLYVK",
+      "score": 88.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 106.47,
+      "breakout": null,
+      "risk_amount": 7.86,
+      "reward_amount": 34.3,
+      "rr_ratio": 4.37,
+      "target": 148.63,
+      "rs_slope": 0.659,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.8% above 50 SMA",
+        "SMAs rising strongly (50:0.231, 200:0.101)",
+        "\ud83d\udd34 Revenue: Recent decline -28.0% QoQ (3Q avg: 6.6%, PENALTY)",
+        "\ud83d\udfe2 EPS: +690% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (0.6M vs 0.4M, ratio 1.50)",
+        "\u2713 Strong RS: 0.659 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.4:1 ($34.30 upside, $7.86 risk)"
+      ]
+    },
+    {
+      "rank": 67,
+      "ticker": "CBLL",
+      "score": 88.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 28.2,
+      "breakout": null,
+      "risk_amount": 0.87,
+      "reward_amount": 8.72,
+      "rr_ratio": 10.0,
+      "target": 37.79,
+      "rs_slope": 0.783,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.9% above 50 SMA",
+        "SMAs rising strongly (50:0.360, 200:0.207)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.8% QoQ (6.9% \u2192 6.1% \u2192 4.4%)",
+        "\ud83d\udd34 EPS: -49% YoY",
+        "Inventory neutral (3.2% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.90 - distribution)",
+        "\u2713 Strong RS: 0.783 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 68,
+      "ticker": "HURN",
+      "score": 88.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 175.32,
+      "breakout": null,
+      "risk_amount": 6.42,
+      "reward_amount": 54.52,
+      "rr_ratio": 8.49,
+      "target": 236.26,
+      "rs_slope": 0.606,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.6% above 50 SMA",
+        "SMAs rising strongly (50:0.245, 200:0.126)",
+        "\ud83d\udd34 Revenue: 3Q avg nan% QoQ (2.2% \u2192 nan% \u2192 nan%)",
+        "\ud83d\udfe1 EPS: +2% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.60 - distribution)",
+        "\u2713 Strong RS: 0.606 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 8.5:1 ($54.52 upside, $6.42 risk)"
+      ]
+    },
+    {
+      "rank": 69,
+      "ticker": "ALRM",
+      "score": 87.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 65.09,
+      "breakout": null,
+      "risk_amount": 2.43,
+      "reward_amount": 20.26,
+      "rr_ratio": 8.35,
+      "target": 87.78000000000002,
+      "rs_slope": 0.283,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.2% above 50 SMA",
+        "SMAs rising strongly (50:0.414, 200:0.200)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.2% QoQ (1.4% \u2192 4.7% \u2192 0.6%)",
+        "\ud83d\udfe1 EPS: +2% YoY",
+        "\u26a0 Inventory building (6.8% QoQ)",
+        "\u2713 Volume heavier on up days (0.4M vs 0.3M, ratio 1.34)",
+        "\u2713 Strong RS: 0.283 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 70,
+      "ticker": "SAFT",
+      "score": 87.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 100.81,
+      "breakout": 102.97,
+      "risk_amount": 3.12,
+      "reward_amount": 31.18,
+      "rr_ratio": 10.0,
+      "target": 134.15,
+      "rs_slope": 0.138,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.5% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe2 VCP Breakout (2 contractions) (volume confirmed)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.7% QoQ (-1.3% \u2192 3.6% \u2192 -0.2%)",
+        "\ud83d\udfe1 EPS: +7% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.89 - distribution)",
+        "\u2713 Strong RS: 0.138 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 71,
+      "ticker": "LLYVA",
+      "score": 87.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 104.82,
+      "breakout": null,
+      "risk_amount": 8.21,
+      "reward_amount": 33.91,
+      "rr_ratio": 4.13,
+      "target": 146.94,
+      "rs_slope": 0.736,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 10.9% above 50 SMA",
+        "SMAs rising strongly (50:0.254, 200:0.103)",
+        "\ud83d\udd34 Revenue: Recent decline -28.0% QoQ (3Q avg: 6.6%, PENALTY)",
+        "\ud83d\udfe2 EPS: +690% YoY (strong earnings)",
+        "Volume slightly heavier on up days (ratio 1.16)",
+        "\u2713 Strong RS: 0.736 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.1:1 ($33.91 upside, $8.21 risk)"
+      ]
+    },
+    {
+      "rank": 72,
+      "ticker": "PCTY",
+      "score": 87.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 174.12,
+      "breakout": null,
+      "risk_amount": 5.93,
+      "reward_amount": 54.02,
+      "rr_ratio": 9.12,
+      "target": 234.07000000000002,
+      "rs_slope": 0.391,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.8% above 50 SMA",
+        "SMAs rising strongly (50:0.430, 200:0.259)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.6% QoQ (20.7% \u2192 -11.5% \u2192 1.6%)",
+        "\ud83d\udfe2 EPS: +24% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.71 - distribution)",
+        "\u2713 Strong RS: 0.391 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 9.1:1 ($54.02 upside, $5.93 risk)"
+      ]
+    },
+    {
+      "rank": 73,
+      "ticker": "AMGN",
+      "score": 86.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 458.15,
+      "breakout": null,
+      "risk_amount": 14.17,
+      "reward_amount": 141.7,
+      "rr_ratio": 10.0,
+      "target": 614.02,
+      "rs_slope": 0.507,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.1% above 50 SMA",
+        "SMAs rising strongly (50:0.343, 200:0.138)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.4% QoQ (-12.6% \u2192 16.7% \u2192 3.1%)",
+        "\ud83d\udfe1 EPS: +19% YoY",
+        "Inventory neutral (2.7% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.82 - distribution)",
+        "\u2713 Strong RS: 0.507 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 74,
+      "ticker": "CTKB",
+      "score": 86.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 5.88,
+      "breakout": null,
+      "risk_amount": 0.45,
+      "reward_amount": 1.9,
+      "rr_ratio": 4.23,
+      "target": 8.23,
+      "rs_slope": 0.73,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.6% above 50 SMA",
+        "SMAs rising strongly (50:0.430, 200:0.217)",
+        "\ud83d\udd34 Revenue: 3Q avg -3.1% QoQ (-29.0% \u2192 9.1% \u2192 10.6%)",
+        "\ud83d\udd34 EPS: -25% YoY",
+        "Inventory neutral (0.2% QoQ)",
+        "\u2713 Volume heavier on up days (1.9M vs 0.8M, ratio 2.48)",
+        "\u2713 Strong RS: 0.730 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 75,
+      "ticker": "PUBM",
+      "score": 86.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 20.48,
+      "breakout": null,
+      "risk_amount": 2.28,
+      "reward_amount": 6.83,
+      "rr_ratio": 3.0,
+      "target": 29.590000000000003,
+      "rs_slope": 0.872,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 20.6% above 50 SMA",
+        "SMAs rising strongly (50:0.351, 200:0.532)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.7% QoQ (-21.8% \u2192 25.6% \u2192 1.3%)",
+        "\ud83d\udfe2 EPS: +179% YoY (strong earnings)",
+        "Volume pattern neutral (ratio 1.08)",
+        "\u2713 Strong RS: 0.872 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 76,
+      "ticker": "DRH",
+      "score": 85.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 14.15,
+      "breakout": null,
+      "risk_amount": 0.77,
+      "reward_amount": 4.48,
+      "rr_ratio": 5.8,
+      "target": 19.4,
+      "rs_slope": 0.377,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.3% above 50 SMA",
+        "SMAs rising strongly (50:0.349, 200:0.215)",
+        "\ud83d\udd34 Revenue: Recent decline -6.5% QoQ (3Q avg: 3.6%, PENALTY)",
+        "\ud83d\udfe2 EPS: +60% YoY (strong earnings)",
+        "\u2713 Volume heavier on up days (3.9M vs 2.4M, ratio 1.61)",
+        "\u2713 Strong RS: 0.377 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 5.8:1 ($4.48 upside, $0.77 risk)"
+      ]
+    },
+    {
+      "rank": 77,
+      "ticker": "BATRK",
+      "score": 85.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 52.83,
+      "breakout": null,
+      "risk_amount": 5.87,
+      "reward_amount": 17.61,
+      "rr_ratio": 3.0,
+      "target": 76.31,
+      "rs_slope": 0.696,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.9% above 50 SMA",
+        "SMAs rising strongly (50:0.074, 200:0.121)",
+        "\ud83d\udfe2 Revenue: 3Q avg 115.9% QoQ (17.5% \u2192 323.7% \u2192 6.4%)",
+        "\ud83d\udd34 EPS: -68% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.88 - distribution)",
+        "\u2713 Strong RS: 0.696 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($17.61 upside)"
+      ]
+    },
+    {
+      "rank": 78,
+      "ticker": "QLYS",
+      "score": 84.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 209.2,
+      "breakout": null,
+      "risk_amount": 23.24,
+      "reward_amount": 69.73,
+      "rr_ratio": 3.0,
+      "target": 302.17,
+      "rs_slope": 1.909,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 13.6% above 50 SMA",
+        "SMAs rising strongly (50:0.364, 200:0.368)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.4% QoQ (0.2% \u2192 3.7% \u2192 3.2%)",
+        "\ud83d\udfe1 EPS: +17% YoY",
+        "Volume slightly heavier on up days (ratio 1.13)",
+        "\u2713 Strong RS: 1.909 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($69.73 upside)"
+      ]
+    },
+    {
+      "rank": 79,
+      "ticker": "TGTX",
+      "score": 84.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 62.76,
+      "breakout": null,
+      "risk_amount": 1.94,
+      "reward_amount": 19.41,
+      "rr_ratio": 10.0,
+      "target": 84.11,
+      "rs_slope": 0.473,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.0% above 50 SMA",
+        "SMAs rising strongly (50:0.403, 200:0.409)",
+        "\ud83d\udfe2 Revenue: 3Q avg 10.6% QoQ (6.4% \u2192 17.3% \u2192 8.2%)",
+        "\ud83d\udd34 EPS: -86% YoY",
+        "\u26a0 Inventory building rapidly (31.3% QoQ - demand concern)",
+        "\u26a0 Volume heavier on down days (ratio 0.83 - distribution)",
+        "\u2713 Strong RS: 0.473 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 80,
+      "ticker": "EXEL",
+      "score": 84.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 65.75,
+      "breakout": null,
+      "risk_amount": 2.03,
+      "reward_amount": 20.33,
+      "rr_ratio": 10.0,
+      "target": 88.11,
+      "rs_slope": 0.243,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.5% above 50 SMA",
+        "SMAs rising strongly (50:0.317, 200:0.227)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.2% QoQ (2.0% \u2192 2.9% \u2192 4.8%)",
+        "\ud83d\udfe2 EPS: +23% YoY",
+        "Inventory neutral (4.0% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.71 - distribution)",
+        "\u2713 Strong RS: 0.243 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 81,
+      "ticker": "RMNI",
+      "score": 84.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 4.93,
+      "breakout": null,
+      "risk_amount": 0.15,
+      "reward_amount": 1.52,
+      "rr_ratio": 10.0,
+      "target": 6.6,
+      "rs_slope": 0.188,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.9% above 50 SMA",
+        "SMAs rising strongly (50:0.361, 200:0.242)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.8% QoQ (-3.9% \u2192 5.3% \u2192 0.9%)",
+        "\ud83d\udfe2 EPS: +133% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.75 - distribution)",
+        "\u2713 Strong RS: 0.188 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($1.52 upside, $0.15 risk)"
+      ]
+    },
+    {
+      "rank": 82,
+      "ticker": "CTAS",
+      "score": 83.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 215.8,
+      "breakout": null,
+      "risk_amount": 7.29,
+      "reward_amount": 66.93,
+      "rr_ratio": 9.18,
+      "target": 290.02,
+      "rs_slope": 0.065,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.4% above 50 SMA",
+        "SMAs rising strongly (50:0.238, 200:0.075)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.5% QoQ (1.5% \u2192 2.2% \u2192 3.7%)",
+        "\ud83d\udfe1 EPS: +13% YoY",
+        "Inventory neutral (1.2% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.78 - distribution)",
+        "Positive RS: 0.065"
+      ]
+    },
+    {
+      "rank": 83,
+      "ticker": "MORN",
+      "score": 83.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 222.2,
+      "breakout": null,
+      "risk_amount": 6.87,
+      "reward_amount": 68.72,
+      "rr_ratio": 10.0,
+      "target": 297.78999999999996,
+      "rs_slope": 0.017,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.1% above 50 SMA",
+        "SMAs rising strongly (50:0.354, 200:0.193)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.6% QoQ (0.6% \u2192 2.9% \u2192 1.3%)",
+        "\ud83d\udfe2 EPS: +41% YoY",
+        "\u2713 Volume heavier on up days (0.4M vs 0.2M, ratio 1.45)",
+        "Neutral RS: 0.017",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($68.72 upside, $6.87 risk)"
+      ]
+    },
+    {
+      "rank": 84,
+      "ticker": "MGRC",
+      "score": 83.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 119.67,
+      "breakout": null,
+      "risk_amount": 3.7,
+      "reward_amount": 37.01,
+      "rr_ratio": 10.0,
+      "target": 160.38,
+      "rs_slope": 0.224,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.8% above 50 SMA",
+        "SMAs rising strongly (50:0.196, 200:0.036)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.3% QoQ (-22.7% \u2192 11.4% \u2192 24.2%)",
+        "\ud83d\udfe1 EPS: +16% YoY",
+        "\u2713 Inventory drawing (-36.8% QoQ - strong demand)",
+        "\u26a0 Volume heavier on down days (ratio 0.86 - distribution)",
+        "\u2713 Strong RS: 0.224 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 85,
+      "ticker": "BWIN",
+      "score": 82.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 31.26,
+      "breakout": 32.03,
+      "risk_amount": 0.97,
+      "reward_amount": 9.67,
+      "rr_ratio": 10.0,
+      "target": 41.7,
+      "rs_slope": 0.124,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.6% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe2 VCP Breakout (6 contractions) (volume confirmed)",
+        "\ud83d\udd34 Revenue: Recent decline -2.6% QoQ (3Q avg: 14.4%, PENALTY)",
+        "\ud83d\udd34 EPS: -133% YoY",
+        "Volume slightly heavier on up days (ratio 1.24)",
+        "\u2713 Strong RS: 0.124 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 86,
+      "ticker": "ROP",
+      "score": 82.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 453.45,
+      "breakout": null,
+      "risk_amount": 14.02,
+      "reward_amount": 140.24,
+      "rr_ratio": 10.0,
+      "target": 607.71,
+      "rs_slope": 0.231,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.3% above 50 SMA",
+        "SMAs rising strongly (50:0.507, 200:0.191)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.8% QoQ (1.8% \u2192 0.6% \u2192 3.0%)",
+        "\ud83d\udfe2 EPS: +33% YoY",
+        "\u26a0 Inventory building (5.4% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.00 - distribution)",
+        "\u2713 Strong RS: 0.231 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 87,
+      "ticker": "LILA",
+      "score": 82.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 9.48,
+      "breakout": null,
+      "risk_amount": 0.68,
+      "reward_amount": 3.05,
+      "rr_ratio": 4.5,
+      "target": 13.21,
+      "rs_slope": 0.45,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.2% above 50 SMA",
+        "SMAs rising strongly (50:0.249, 200:0.306)",
+        "\ud83d\udd34 Revenue: 3Q avg -1.1% QoQ (-6.6% \u2192 1.8% \u2192 1.3%)",
+        "\ud83d\udd34 EPS: -2200% YoY",
+        "Volume slightly heavier on up days (ratio 1.30)",
+        "\u2713 Strong RS: 0.450 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.5:1 ($3.05 upside, $0.68 risk)"
+      ]
+    },
+    {
+      "rank": 88,
+      "ticker": "ULBI",
+      "score": 82.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 14.9,
+      "breakout": null,
+      "risk_amount": 0.46,
+      "reward_amount": 4.61,
+      "rr_ratio": 10.0,
+      "target": 19.970000000000002,
+      "rs_slope": 0.092,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 25.3% above 50 SMA",
+        "SMAs rising strongly (50:1.890, 200:0.638)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udd34 Revenue: 3Q avg -0.1% QoQ (-2.1% \u2192 1.0% \u2192 0.7%)",
+        "\ud83d\udfe2 EPS: +300% YoY (strong earnings)",
+        "\u26a0 Inventory building (6.1% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.50 - distribution)"
+      ]
+    },
+    {
+      "rank": 89,
+      "ticker": "COLM",
+      "score": 82.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 67.84,
+      "breakout": null,
+      "risk_amount": 2.1,
+      "reward_amount": 20.98,
+      "rr_ratio": 10.0,
+      "target": 90.92,
+      "rs_slope": -0.231,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.3% above 50 SMA",
+        "SMAs rising strongly (50:0.589, 200:0.122)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.8% QoQ (-27.2% \u2192 -21.1% \u2192 56.7%)",
+        "\ud83d\udfe2 EPS: +75% YoY (strong earnings)",
+        "Inventory neutral (1.6% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.81 - distribution)",
+        "\u26a0 Declining RS: -0.231 (underperforming SPY)"
+      ]
+    },
+    {
+      "rank": 90,
+      "ticker": "JJSF",
+      "score": 82.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 88.85,
+      "breakout": null,
+      "risk_amount": 3.37,
+      "reward_amount": 27.67,
+      "rr_ratio": 8.22,
+      "target": 119.89,
+      "rs_slope": 0.078,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 5.6% above 50 SMA",
+        "SMAs rising strongly (50:0.335, 200:0.071)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.5% QoQ (-16.2% \u2192 0.3% \u2192 23.5%)",
+        "\ud83d\udd34 EPS: -17% YoY",
+        "Inventory neutral (-0.1% QoQ)",
+        "\u2713 Volume heavier on up days (0.2M vs 0.2M, ratio 1.47)",
+        "Positive RS: 0.078"
+      ]
+    },
+    {
+      "rank": 91,
+      "ticker": "CART",
+      "score": 81.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 54.9,
+      "breakout": null,
+      "risk_amount": 1.7,
+      "reward_amount": 16.98,
+      "rr_ratio": 10.0,
+      "target": 73.58,
+      "rs_slope": -0.094,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.1% above 50 SMA",
+        "SMAs rising strongly (50:0.441, 200:0.239)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.4% QoQ (2.7% \u2192 2.4% \u2192 5.0%)",
+        "\ud83d\udfe1 EPS: +18% YoY",
+        "\u2713 Volume heavier on up days (2.0M vs 1.4M, ratio 1.43)",
+        "Weak RS: -0.094",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($16.98 upside, $1.70 risk)"
+      ]
+    },
+    {
+      "rank": 92,
+      "ticker": "MANH",
+      "score": 81.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 236.69,
+      "breakout": null,
+      "risk_amount": 7.32,
+      "reward_amount": 73.2,
+      "rr_ratio": 10.0,
+      "target": 317.21,
+      "rs_slope": 0.175,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.2% above 50 SMA",
+        "SMAs rising strongly (50:0.382, 200:0.315)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.2% QoQ (4.4% \u2192 5.5% \u2192 2.8%)",
+        "\ud83d\udfe1 EPS: +8% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.81 - distribution)",
+        "\u2713 Strong RS: 0.175 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($73.20 upside, $7.32 risk)"
+      ]
+    },
+    {
+      "rank": 93,
+      "ticker": "CCSI",
+      "score": 81.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 38.79,
+      "breakout": null,
+      "risk_amount": 1.69,
+      "reward_amount": 12.14,
+      "rr_ratio": 7.18,
+      "target": 52.62,
+      "rs_slope": 0.253,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.3% above 50 SMA",
+        "SMAs rising strongly (50:0.279, 200:0.219)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.4% QoQ (-0.8% \u2192 1.6% \u2192 3.3%)",
+        "\ud83d\udfe2 EPS: +34% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.90 - distribution)",
+        "\u2713 Strong RS: 0.253 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 7.2:1 ($12.14 upside, $1.69 risk)"
+      ]
+    },
+    {
+      "rank": 94,
+      "ticker": "LNTH",
+      "score": 81.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 99.04,
+      "breakout": 100.4,
+      "risk_amount": 3.06,
+      "reward_amount": 30.63,
+      "rr_ratio": 10.0,
+      "target": 131.03,
+      "rs_slope": 0.124,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.1% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe1 VCP Breakout (5 contractions) (low volume)",
+        "\ud83d\udd34 Revenue: 3Q avg -1.3% QoQ (-7.2% \u2192 2.9% \u2192 0.4%)",
+        "\ud83d\udd34 EPS: -20% YoY",
+        "\u26a0 Inventory building (11.6% QoQ)",
+        "\u2713 Volume heavier on up days (0.7M vs 0.5M, ratio 1.52)"
+      ]
+    },
+    {
+      "rank": 95,
+      "ticker": "TLN",
+      "score": 81.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 349.99,
+      "breakout": null,
+      "risk_amount": 10.82,
+      "reward_amount": 108.24,
+      "rr_ratio": 10.0,
+      "target": 469.05,
+      "rs_slope": 0.357,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.8% above 50 SMA",
+        "SMAs rising strongly (50:0.385, 200:0.006)",
+        "\ud83d\udfe2 Revenue: 3Q avg 31.9% QoQ (61.0% \u2192 -22.7% \u2192 57.5%)",
+        "\ud83d\udd34 EPS: -32% YoY",
+        "\u26a0 Inventory building (6.0% QoQ)",
+        "Volume pattern neutral (ratio 0.93)",
+        "\u2713 Strong RS: 0.357 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 96,
+      "ticker": "KRYS",
+      "score": 81.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 339.3,
+      "breakout": null,
+      "risk_amount": 13.73,
+      "reward_amount": 105.91,
+      "rr_ratio": 7.71,
+      "target": 458.94000000000005,
+      "rs_slope": 1.119,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.3% above 50 SMA",
+        "SMAs rising weakly",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.0% QoQ (8.6% \u2192 2.5% \u2192 6.8%)",
+        "\ud83d\udd34 EPS: -23% YoY",
+        "\u26a0 Inventory building (11.5% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.30)",
+        "\u2713 Strong RS: 1.119 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 97,
+      "ticker": "DUOL",
+      "score": 81.0,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 149.74,
+      "breakout": null,
+      "risk_amount": 16.64,
+      "reward_amount": 49.91,
+      "rr_ratio": 3.0,
+      "target": 216.29,
+      "rs_slope": 0.311,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 10.6% above 50 SMA",
+        "SMAs rising strongly (50:0.127, 200:0.162)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.0% QoQ (3.2% \u2192 2.2% \u2192 3.5%)",
+        "\ud83d\udd34 EPS: -91% YoY",
+        "\u2713 Volume heavier on up days (1.3M vs 0.7M, ratio 1.81)",
+        "\u2713 Strong RS: 0.311 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($49.91 upside)"
+      ]
+    },
+    {
+      "rank": 98,
+      "ticker": "SLAB",
+      "score": 81.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 218.02,
+      "breakout": null,
+      "risk_amount": 6.74,
+      "reward_amount": 67.43,
+      "rr_ratio": 10.0,
+      "target": 292.19000000000005,
+      "rs_slope": 0.178,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.3% above 50 SMA",
+        "SMAs rising weakly",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.5% QoQ (2.5% \u2192 6.9% \u2192 9.9%)",
+        "\ud83d\udfe2 EPS: +187% YoY (strong earnings)",
+        "\u26a0 Inventory building (8.2% QoQ)",
+        "Volume pattern neutral (ratio 0.92)",
+        "\u2713 Strong RS: 0.178 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 99,
+      "ticker": "III",
+      "score": 80.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 5.92,
+      "breakout": null,
+      "risk_amount": 0.18,
+      "reward_amount": 1.83,
+      "rr_ratio": 10.0,
+      "target": 7.93,
+      "rs_slope": 0.533,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.1% above 50 SMA",
+        "SMAs rising strongly (50:0.338, 200:0.164)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.1% QoQ (-0.0% \u2192 7.0% \u2192 -0.6%)",
+        "\ud83d\udfe1 EPS: +17% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.82 - distribution)",
+        "\u2713 Strong RS: 0.533 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($1.83 upside, $0.18 risk)"
+      ]
+    },
+    {
+      "rank": 100,
+      "ticker": "BTSG",
+      "score": 80.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 64.19,
+      "breakout": null,
+      "risk_amount": 1.99,
+      "reward_amount": 19.85,
+      "rr_ratio": 10.0,
+      "target": 86.03,
+      "rs_slope": 0.098,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.2% above 50 SMA",
+        "SMAs rising strongly (50:0.282, 200:0.235)",
+        "\ud83d\udfe2 Revenue: 3Q avg 5.9% QoQ (1.8% \u2192 7.2% \u2192 8.8%)",
+        "\ud83d\udfe2 EPS: +67% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (16.8% QoQ - demand concern)",
+        "\u26a0 Volume heavier on down days (ratio 0.18 - distribution)",
+        "Positive RS: 0.098"
+      ]
+    },
+    {
+      "rank": 101,
+      "ticker": "TRUP",
+      "score": 80.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 35.68,
+      "breakout": null,
+      "risk_amount": 2.26,
+      "reward_amount": 11.38,
+      "rr_ratio": 5.04,
+      "target": 49.32,
+      "rs_slope": 0.602,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 16.8% above 50 SMA",
+        "SMAs rising strongly (50:0.843, 200:0.124)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.3% QoQ (2.7% \u2192 1.9% \u2192 2.3%)",
+        "\ud83d\udd34 EPS: -27% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.79 - distribution)",
+        "\u2713 Strong RS: 0.602 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 5.0:1 ($11.38 upside, $2.26 risk)"
+      ]
+    },
+    {
+      "rank": 102,
+      "ticker": "CME",
+      "score": 80.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 305.19,
+      "breakout": null,
+      "risk_amount": 9.44,
+      "reward_amount": 94.39,
+      "rr_ratio": 10.0,
+      "target": 409.02,
+      "rs_slope": 0.291,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.4% above 50 SMA",
+        "SMAs rising strongly (50:0.296, 200:0.039)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.2% QoQ (14.0% \u2192 -9.2% \u2192 1.8%)",
+        "\ud83d\udfe1 EPS: +16% YoY",
+        "Volume pattern neutral (ratio 0.97)",
+        "\u2713 Strong RS: 0.291 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($94.39 upside, $9.44 risk)"
+      ]
+    },
+    {
+      "rank": 103,
+      "ticker": "ADP",
+      "score": 80.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 301.96,
+      "breakout": null,
+      "risk_amount": 9.34,
+      "reward_amount": 93.39,
+      "rr_ratio": 10.0,
+      "target": 404.68999999999994,
+      "rs_slope": 0.351,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.9% above 50 SMA",
+        "SMAs rising strongly (50:0.313, 200:0.200)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.1% QoQ (10.8% \u2192 -7.8% \u2192 0.3%)",
+        "\ud83d\udfe1 EPS: +14% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.79 - distribution)",
+        "\u2713 Strong RS: 0.351 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($93.39 upside, $9.34 risk)"
+      ]
+    },
+    {
+      "rank": 104,
+      "ticker": "HCSG",
+      "score": 80.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 24.44,
+      "breakout": null,
+      "risk_amount": 1.18,
+      "reward_amount": 7.69,
+      "rr_ratio": 6.5,
+      "target": 33.31,
+      "rs_slope": 0.358,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.6% above 50 SMA",
+        "SMAs rising strongly (50:0.337, 200:0.114)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.9% QoQ (-0.8% \u2192 1.7% \u2192 1.9%)",
+        "\ud83d\udd34 EPS: -39% YoY",
+        "Inventory neutral (-1.9% QoQ)",
+        "Volume pattern neutral (ratio 1.09)",
+        "\u2713 Strong RS: 0.358 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 105,
+      "ticker": "SAIL",
+      "score": 80.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 22.15,
+      "breakout": null,
+      "risk_amount": 2.46,
+      "reward_amount": 7.38,
+      "rr_ratio": 3.0,
+      "target": 31.99,
+      "rs_slope": 1.163,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 15.2% above 50 SMA",
+        "SMAs rising strongly (50:0.336, 200:0.258)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.3% QoQ (4.5% \u2192 -4.9% \u2192 10.2%)",
+        "\ud83d\udd34 EPS: -350% YoY",
+        "Volume slightly heavier on up days (ratio 1.27)",
+        "\u2713 Strong RS: 1.163 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.0:1 ($7.38 upside)"
+      ]
+    },
+    {
+      "rank": 106,
+      "ticker": "PGNY",
+      "score": 80.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 34.84,
+      "breakout": null,
+      "risk_amount": 1.57,
+      "reward_amount": 10.92,
+      "rr_ratio": 6.95,
+      "target": 47.330000000000005,
+      "rs_slope": 0.267,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.6% above 50 SMA",
+        "SMAs rising strongly (50:0.653, 200:0.296)",
+        "\ud83d\udd34 Revenue: Recent decline -2.6% QoQ (3Q avg: 2.4%, PENALTY)",
+        "\ud83d\udfe2 EPS: +113% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.76 - distribution)",
+        "\u2713 Strong RS: 0.267 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 7.0:1 ($10.92 upside, $1.57 risk)"
+      ]
+    },
+    {
+      "rank": 107,
+      "ticker": "TASK",
+      "score": 79.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 9.13,
+      "breakout": null,
+      "risk_amount": 0.61,
+      "reward_amount": 2.92,
+      "rr_ratio": 4.82,
+      "target": 12.66,
+      "rs_slope": 0.716,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 10.2% above 50 SMA",
+        "SMAs rising strongly (50:0.300, 200:0.189)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.2% QoQ (-2.1% \u2192 0.8% \u2192 1.9%)",
+        "\ud83d\udd34 EPS: -18% YoY",
+        "Volume pattern neutral (ratio 0.96)",
+        "\u2713 Strong RS: 0.716 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.8:1 ($2.92 upside, $0.61 risk)"
+      ]
+    },
+    {
+      "rank": 108,
+      "ticker": "ULCC",
+      "score": 79.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 8.25,
+      "breakout": null,
+      "risk_amount": 0.92,
+      "reward_amount": 2.75,
+      "rr_ratio": 3.0,
+      "target": 11.92,
+      "rs_slope": 0.565,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 31.9% above 50 SMA",
+        "SMAs rising strongly (50:0.715, 200:0.240)",
+        "\u26a0 Over-extended: 31.9% above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 11.5% QoQ (-0.5% \u2192 28.9% \u2192 5.9%)",
+        "\ud83d\udd34 EPS: -32% YoY",
+        "\u26a0 Inventory building rapidly (15.4% QoQ - demand concern)",
+        "\u2713 Volume heavier on up days (5.6M vs 2.6M, ratio 2.19)"
+      ]
+    },
+    {
+      "rank": 109,
+      "ticker": "VRSN",
+      "score": 79.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 310.91,
+      "breakout": null,
+      "risk_amount": 13.84,
+      "reward_amount": 97.43,
+      "rr_ratio": 7.04,
+      "target": 422.18,
+      "rs_slope": 0.532,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 4.6% above 50 SMA",
+        "SMAs rising strongly (50:0.184, 200:0.183)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.4% QoQ (0.8% \u2192 1.3% \u2192 1.9%)",
+        "\ud83d\udfe1 EPS: +4% YoY",
+        "Volume slightly heavier on up days (ratio 1.15)",
+        "\u2713 Strong RS: 0.532 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 7.0:1 ($97.43 upside, $13.84 risk)"
+      ]
+    },
+    {
+      "rank": 110,
+      "ticker": "CARL",
+      "score": 79.2,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 22.29,
+      "breakout": null,
+      "risk_amount": 2.48,
+      "reward_amount": 7.43,
+      "rr_ratio": 3.0,
+      "target": 32.2,
+      "rs_slope": 2.672,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 43.4% above 50 SMA",
+        "SMAs rising strongly (50:0.749, 200:0.352)",
+        "\u26a0 Over-extended: 43.4% above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 13.3% QoQ (16.0% \u2192 6.3% \u2192 17.5%)",
+        "\ud83d\udd34 EPS: -53% YoY",
+        "\u26a0 Inventory building (10.3% QoQ)",
+        "Volume slightly heavier on up days (ratio 1.27)"
+      ]
+    },
+    {
+      "rank": 111,
+      "ticker": "LILAK",
+      "score": 79.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 9.46,
+      "breakout": null,
+      "risk_amount": 0.67,
+      "reward_amount": 3.04,
+      "rr_ratio": 4.55,
+      "target": 13.170000000000002,
+      "rs_slope": 0.452,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.2% above 50 SMA",
+        "SMAs rising strongly (50:0.254, 200:0.301)",
+        "\ud83d\udd34 Revenue: 3Q avg -1.1% QoQ (-6.6% \u2192 1.8% \u2192 1.3%)",
+        "\ud83d\udd34 EPS: -2200% YoY",
+        "Volume pattern neutral (ratio 0.97)",
+        "\u2713 Strong RS: 0.452 (outperforming SPY)",
+        "\ud83d\udfe2 Excellent R/R: 4.6:1 ($3.04 upside, $0.67 risk)"
+      ]
+    },
+    {
+      "rank": 112,
+      "ticker": "ATEX",
+      "score": 79.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 92.86,
+      "breakout": null,
+      "risk_amount": 10.32,
+      "reward_amount": 30.95,
+      "rr_ratio": 3.0,
+      "target": 134.13,
+      "rs_slope": 2.734,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 20.5% above 50 SMA",
+        "SMAs rising strongly (50:0.310, 200:0.440)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 8.2% QoQ (24.5% \u2192 0.0% \u2192 0.0%)",
+        "\ud83d\udd34 EPS: -109% YoY",
+        "Volume pattern neutral (ratio 0.94)",
+        "\u2713 Strong RS: 2.734 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 113,
+      "ticker": "NDAQ",
+      "score": 78.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 107.57,
+      "breakout": null,
+      "risk_amount": 3.76,
+      "reward_amount": 33.4,
+      "rr_ratio": 8.88,
+      "target": 144.73,
+      "rs_slope": 0.588,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.3% above 50 SMA",
+        "SMAs rising strongly (50:0.334, 200:0.148)",
+        "\ud83d\udd34 Revenue: Recent decline -5.5% QoQ (3Q avg: 4.5%, PENALTY)",
+        "\ud83d\udfe2 EPS: +32% YoY",
+        "\u2713 Volume heavier on up days (5.0M vs 3.8M, ratio 1.30)",
+        "\u2713 Strong RS: 0.588 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 8.9:1 ($33.40 upside, $3.76 risk)"
+      ]
+    },
+    {
+      "rank": 114,
+      "ticker": "COKE",
+      "score": 78.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 201.96,
+      "breakout": 207.97,
+      "risk_amount": 6.25,
+      "reward_amount": 62.46,
+      "rr_ratio": 10.0,
+      "target": 270.43,
+      "rs_slope": 0.394,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.1% above 50 SMA",
+        "SMAs rising strongly (50:0.214, 200:0.127)",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udd34 Revenue: Recent decline -3.1% QoQ (3Q avg: 1.7%, PENALTY)",
+        "\ud83d\udfe2 EPS: +61% YoY (strong earnings)",
+        "Inventory neutral (3.5% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.64 - distribution)"
+      ]
+    },
+    {
+      "rank": 115,
+      "ticker": "HLT",
+      "score": 78.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 354.22,
+      "breakout": null,
+      "risk_amount": 10.96,
+      "reward_amount": 109.55,
+      "rr_ratio": 10.0,
+      "target": 474.73,
+      "rs_slope": 0.124,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.3% above 50 SMA",
+        "SMAs rising strongly (50:0.343, 200:0.082)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.8% QoQ (-4.9% \u2192 13.8% \u2192 -0.5%)",
+        "\ud83d\udfe2 EPS: +33% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.78 - distribution)",
+        "\u2713 Strong RS: 0.124 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($109.55 upside, $10.96 risk)"
+      ]
+    },
+    {
+      "rank": 116,
+      "ticker": "DORM",
+      "score": 77.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 129.6,
+      "breakout": null,
+      "risk_amount": 4.16,
+      "reward_amount": 40.13,
+      "rr_ratio": 9.65,
+      "target": 173.89,
+      "rs_slope": 0.205,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.2% above 50 SMA",
+        "SMAs rising strongly (50:0.172, 200:0.025)",
+        "\ud83d\udfe1 Revenue: 3Q avg 1.5% QoQ (-1.7% \u2192 3.0% \u2192 3.1%)",
+        "\ud83d\udd34 EPS: -20% YoY",
+        "Inventory neutral (-2.6% QoQ)",
+        "\u2713 Volume heavier on up days (0.2M vs 0.1M, ratio 1.86)",
+        "\u2713 Strong RS: 0.205 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 117,
+      "ticker": "DBX",
+      "score": 77.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 35.29,
+      "breakout": null,
+      "risk_amount": 1.27,
+      "reward_amount": 10.97,
+      "rr_ratio": 8.66,
+      "target": 47.53,
+      "rs_slope": 0.747,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.5% above 50 SMA",
+        "SMAs rising strongly (50:0.076, 200:0.197)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.1% QoQ (-1.1% \u2192 0.3% \u2192 0.9%)",
+        "\ud83d\udfe1 EPS: +11% YoY",
+        "Volume pattern neutral (ratio 1.06)",
+        "\u2713 Strong RS: 0.747 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 8.7:1 ($10.97 upside, $1.27 risk)"
+      ]
+    },
+    {
+      "rank": 118,
+      "ticker": "PAYO",
+      "score": 77.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 6.98,
+      "breakout": null,
+      "risk_amount": 0.22,
+      "reward_amount": 2.16,
+      "rr_ratio": 10.0,
+      "target": 9.36,
+      "rs_slope": 0.118,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.5% above 50 SMA",
+        "SMAs rising weakly",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.6% QoQ (-4.0% \u2192 5.8% \u2192 0.0%)",
+        "\u26a0 Volume heavier on down days (ratio 0.84 - distribution)",
+        "\u2713 Strong RS: 0.118 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($2.16 upside, $0.22 risk)",
+        "\ud83d\udfe2 At 52W high: 0.8% from high (pivot zone)"
+      ]
+    },
+    {
+      "rank": 119,
+      "ticker": "CROX",
+      "score": 77.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 149.15,
+      "breakout": null,
+      "risk_amount": 4.61,
+      "reward_amount": 46.13,
+      "rr_ratio": 10.0,
+      "target": 199.89000000000001,
+      "rs_slope": -0.022,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 7.4% above 50 SMA",
+        "SMAs rising strongly (50:0.599, 200:0.291)",
+        "\ud83d\udd34 Revenue: Recent decline -11.6% QoQ (3Q avg: 4.2%, PENALTY)",
+        "\ud83d\udfe2 EPS: +67% YoY (strong earnings)",
+        "\u26a0 Inventory building (6.1% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.79 - distribution)",
+        "Neutral RS: -0.022"
+      ]
+    },
+    {
+      "rank": 120,
+      "ticker": "VERX",
+      "score": 76.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 16.93,
+      "breakout": null,
+      "risk_amount": 0.59,
+      "reward_amount": 5.26,
+      "rr_ratio": 8.98,
+      "target": 22.78,
+      "rs_slope": 0.257,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 9.0% above 50 SMA",
+        "SMAs rising strongly (50:0.830, 200:0.168)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.1% QoQ (1.0% \u2192 3.7% \u2192 4.6%)",
+        "\ud83d\udd34 EPS: -1550% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.59 - distribution)",
+        "\u2713 Strong RS: 0.257 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 9.0:1 ($5.26 upside, $0.59 risk)"
+      ]
+    },
+    {
+      "rank": 121,
+      "ticker": "SAIC",
+      "score": 76.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 145.32,
+      "breakout": null,
+      "risk_amount": 14.62,
+      "reward_amount": 47.98,
+      "rr_ratio": 3.28,
+      "target": 207.92,
+      "rs_slope": 0.956,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 9.7% above 50 SMA",
+        "SMAs rising strongly (50:0.315, 200:0.273)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.4% QoQ (-6.2% \u2192 8.9% \u2192 -1.4%)",
+        "\ud83d\udd34 EPS: -12% YoY",
+        "Volume pattern neutral (ratio 0.93)",
+        "\u2713 Strong RS: 0.956 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.3:1 ($47.98 upside)"
+      ]
+    },
+    {
+      "rank": 122,
+      "ticker": "GEHC",
+      "score": 75.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 76.06,
+      "breakout": null,
+      "risk_amount": 2.35,
+      "reward_amount": 23.52,
+      "rr_ratio": 10.0,
+      "target": 101.92999999999999,
+      "rs_slope": -0.02,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.9% above 50 SMA",
+        "SMAs rising strongly (50:0.477, 200:0.011)",
+        "\ud83d\udd34 Revenue: 3Q avg -0.9% QoQ (-10.0% \u2192 3.2% \u2192 4.1%)",
+        "\ud83d\udfe2 EPS: +39% YoY",
+        "\u26a0 Inventory building (5.8% QoQ)",
+        "Volume pattern neutral (ratio 0.95)",
+        "Neutral RS: -0.020"
+      ]
+    },
+    {
+      "rank": 123,
+      "ticker": "BJRI",
+      "score": 74.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 60.06,
+      "breakout": null,
+      "risk_amount": 1.86,
+      "reward_amount": 18.58,
+      "rr_ratio": 10.0,
+      "target": 80.5,
+      "rs_slope": 0.812,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.1% above 50 SMA",
+        "SMAs rising strongly (50:0.053, 200:0.190)",
+        "\ud83d\udd34 Revenue: Recent decline -7.8% QoQ (3Q avg: 0.5%, PENALTY)",
+        "\ud83d\udfe2 EPS: +1100% YoY (strong earnings)",
+        "Inventory neutral (-1.3% QoQ)",
+        "Volume pattern neutral (ratio 0.92)",
+        "\u2713 Strong RS: 0.812 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 124,
+      "ticker": "VRNS",
+      "score": 74.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 48.08,
+      "breakout": null,
+      "risk_amount": 1.49,
+      "reward_amount": 14.87,
+      "rr_ratio": 10.0,
+      "target": 64.44,
+      "rs_slope": 0.2,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.2% above 50 SMA",
+        "SMAs rising strongly (50:0.096, 200:0.331)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.0% QoQ (-0.1% \u2192 4.0% \u2192 5.2%)",
+        "\ud83d\udd34 EPS: -38% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.84 - distribution)",
+        "\u2713 Strong RS: 0.200 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($14.87 upside, $1.49 risk)"
+      ]
+    },
+    {
+      "rank": 125,
+      "ticker": "GILD",
+      "score": 73.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 161.24,
+      "breakout": null,
+      "risk_amount": 4.99,
+      "reward_amount": 49.87,
+      "rr_ratio": 10.0,
+      "target": 216.10000000000002,
+      "rs_slope": 0.184,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.5% above 50 SMA",
+        "SMAs rising strongly (50:0.301, 200:0.088)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.1% QoQ (-12.2% \u2192 12.1% \u2192 6.4%)",
+        "\ud83d\udd34 EPS: -20% YoY",
+        "Inventory neutral (-2.9% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.00 - distribution)",
+        "\u2713 Strong RS: 0.184 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 126,
+      "ticker": "NTSK",
+      "score": 73.7,
+      "phase": 2,
+      "entry_quality": "Extended",
+      "stop_loss": 30.16,
+      "breakout": null,
+      "risk_amount": 3.35,
+      "reward_amount": 10.05,
+      "rr_ratio": 3.0,
+      "target": 43.56,
+      "rs_slope": 3.084,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 36.6% above 50 SMA",
+        "SMAs rising strongly (50:1.112, 200:0.622)",
+        "\u26a0 Over-extended: 36.6% above 50 SMA",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.2% QoQ (6.6% \u2192 2.7% \u2192 9.4%)",
+        "\ud83d\udd34 EPS: -14% YoY",
+        "\u2713 Inventory drawing (-7.4% QoQ - strong demand)",
+        "\u26a0 Volume heavier on down days (ratio 0.69 - distribution)"
+      ]
+    },
+    {
+      "rank": 127,
+      "ticker": "SIRI",
+      "score": 73.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 30.9,
+      "breakout": null,
+      "risk_amount": 0.96,
+      "reward_amount": 9.56,
+      "rr_ratio": 10.0,
+      "target": 41.42,
+      "rs_slope": 0.266,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 6.4% above 50 SMA",
+        "SMAs rising strongly (50:0.360, 200:0.223)",
+        "\ud83d\udd34 Revenue: 3Q avg -0.6% QoQ (-4.7% \u2192 3.3% \u2192 -0.3%)",
+        "\ud83d\udd34 EPS: -7% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.86 - distribution)",
+        "\u2713 Strong RS: 0.266 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($9.56 upside, $0.96 risk)"
+      ]
+    },
+    {
+      "rank": 128,
+      "ticker": "CSTL",
+      "score": 72.9,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 34.12,
+      "breakout": null,
+      "risk_amount": 1.54,
+      "reward_amount": 10.7,
+      "rr_ratio": 6.93,
+      "target": 46.36,
+      "rs_slope": 0.771,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.5% above 50 SMA",
+        "SMAs rising weakly",
+        "\ud83d\udfe2 Revenue: 3Q avg 6.4% QoQ (-3.8% \u2192 23.7% \u2192 -0.6%)",
+        "\ud83d\udd34 EPS: -550% YoY",
+        "Inventory neutral (-1.9% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.62 - distribution)",
+        "\u2713 Strong RS: 0.771 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 129,
+      "ticker": "PLUS",
+      "score": 72.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 94.06,
+      "breakout": null,
+      "risk_amount": 2.91,
+      "reward_amount": 29.09,
+      "rr_ratio": 10.0,
+      "target": 126.06,
+      "rs_slope": 0.441,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.9% above 50 SMA",
+        "SMAs rising strongly (50:0.152, 200:0.090)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.0% QoQ (-5.4% \u2192 11.6% \u2192 2.9%)",
+        "\ud83d\udfe1 EPS: +18% YoY",
+        "\u26a0 Inventory building rapidly (85.9% QoQ - demand concern)",
+        "\u26a0 Volume heavier on down days (ratio 0.67 - distribution)",
+        "\u2713 Strong RS: 0.441 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 130,
+      "ticker": "PRTH",
+      "score": 72.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 7.69,
+      "breakout": null,
+      "risk_amount": 0.24,
+      "reward_amount": 2.38,
+      "rr_ratio": 10.0,
+      "target": 10.31,
+      "rs_slope": 0.136,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.8% above 50 SMA",
+        "SMAs rising strongly (50:0.303, 200:0.192)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.8% QoQ (1.0% \u2192 5.1% \u2192 2.4%)",
+        "\ud83d\udd34 EPS: -59% YoY",
+        "Volume pattern neutral (ratio 0.92)",
+        "\u2713 Strong RS: 0.136 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($2.38 upside, $0.24 risk)"
+      ]
+    },
+    {
+      "rank": 131,
+      "ticker": "CRCT",
+      "score": 71.6,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 8.43,
+      "breakout": null,
+      "risk_amount": 0.94,
+      "reward_amount": 2.81,
+      "rr_ratio": 3.0,
+      "target": 12.18,
+      "rs_slope": 0.937,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 20.6% above 50 SMA",
+        "SMAs rising strongly (50:0.912, 200:0.440)",
+        "Moderately extended above 50 SMA",
+        "\ud83d\udd34 Revenue: 3Q avg -1.0% QoQ (-21.7% \u2192 -2.0% \u2192 20.7%)",
+        "\ud83d\udfe2 EPS: +30% YoY",
+        "\u26a0 Inventory building rapidly (38.8% QoQ - demand concern)",
+        "Volume pattern neutral (ratio 0.94)"
+      ]
+    },
+    {
+      "rank": 132,
+      "ticker": "FLGT",
+      "score": 71.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 22.42,
+      "breakout": null,
+      "risk_amount": 0.83,
+      "reward_amount": 6.98,
+      "rr_ratio": 8.36,
+      "target": 30.23,
+      "rs_slope": -0.0,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.1% above 50 SMA",
+        "SMAs rising strongly (50:0.274, 200:0.020)",
+        "\ud83d\udfe1 Revenue: 3Q avg 3.8% QoQ (-14.6% \u2192 20.0% \u2192 5.9%)",
+        "\ud83d\udd34 EPS: -129% YoY",
+        "Inventory neutral (4.7% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.71 - distribution)",
+        "Neutral RS: -0.000"
+      ]
+    },
+    {
+      "rank": 133,
+      "ticker": "APOG",
+      "score": 71.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 43.9,
+      "breakout": null,
+      "risk_amount": 1.36,
+      "reward_amount": 13.58,
+      "rr_ratio": 10.0,
+      "target": 58.839999999999996,
+      "rs_slope": 0.233,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.4% above 50 SMA",
+        "SMAs rising strongly (50:0.455, 200:0.085)",
+        "\ud83d\udfe1 Revenue: 3Q avg 4.2% QoQ (0.8% \u2192 -2.5% \u2192 14.1%)",
+        "\ud83d\udd34 EPS: -3% YoY",
+        "\u26a0 Inventory building (14.7% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.58 - distribution)",
+        "\u2713 Strong RS: 0.233 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 134,
+      "ticker": "DIBS",
+      "score": 70.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 4.97,
+      "breakout": null,
+      "risk_amount": 0.15,
+      "reward_amount": 1.54,
+      "rr_ratio": 9.91,
+      "target": 6.66,
+      "rs_slope": -0.309,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 2.6% above 50 SMA",
+        "SMAs rising strongly (50:0.506, 200:0.004)",
+        "\ud83d\udfe1 Revenue: 3Q avg 2.1% QoQ (4.5% \u2192 -2.5% \u2192 4.1%)",
+        "\ud83d\udfe2 EPS: +75% YoY (strong earnings)",
+        "\u26a0 Volume heavier on down days (ratio 0.56 - distribution)",
+        "\u26a0 Declining RS: -0.309 (underperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 9.9:1 ($1.54 upside, $0.15 risk)"
+      ]
+    },
+    {
+      "rank": 135,
+      "ticker": "SGRY",
+      "score": 69.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 24.99,
+      "breakout": null,
+      "risk_amount": 0.77,
+      "reward_amount": 7.73,
+      "rr_ratio": 10.0,
+      "target": 33.489999999999995,
+      "rs_slope": -0.122,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 17.1% above 50 SMA",
+        "SMAs rising strongly (50:1.257, 200:0.371)",
+        "\ud83d\udd34 Revenue: Recent decline -4.0% QoQ (3Q avg: -2.5%, PENALTY)",
+        "\ud83d\udfe1 EPS: +11% YoY",
+        "\u2713 Inventory drawing (-21.6% QoQ - strong demand)",
+        "Volume slightly heavier on up days (ratio 1.19)",
+        "\u26a0 Declining RS: -0.122 (underperforming SPY)"
+      ]
+    },
+    {
+      "rank": 136,
+      "ticker": "REYN",
+      "score": 68.2,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 23.91,
+      "breakout": null,
+      "risk_amount": 0.74,
+      "reward_amount": 7.39,
+      "rr_ratio": 10.0,
+      "target": 32.04,
+      "rs_slope": 0.25,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.2% above 50 SMA",
+        "SMAs rising strongly (50:0.303, 200:0.055)",
+        "\ud83d\udd34 Revenue: 3Q avg -2.5% QoQ (-15.2% \u2192 7.6% \u2192 0.0%)",
+        "\ud83d\udd34 EPS: -26% YoY",
+        "\u26a0 Inventory building (7.9% QoQ)",
+        "Volume pattern neutral (ratio 0.96)",
+        "\u2713 Strong RS: 0.250 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 137,
+      "ticker": "TARS",
+      "score": 68.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 72.83,
+      "breakout": null,
+      "risk_amount": 2.25,
+      "reward_amount": 22.52,
+      "rr_ratio": 10.0,
+      "target": 97.6,
+      "rs_slope": 0.215,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.4% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udfe2 Revenue: 3Q avg 8.7% QoQ (6.8% \u2192 7.3% \u2192 11.9%)",
+        "\ud83d\udd34 EPS: -4700% YoY",
+        "\u26a0 Inventory building rapidly (17.9% QoQ - demand concern)",
+        "\u26a0 Volume heavier on down days (ratio 0.00 - distribution)",
+        "\u2713 Strong RS: 0.215 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 138,
+      "ticker": "CGON",
+      "score": 66.1,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 76.64,
+      "breakout": null,
+      "risk_amount": 2.37,
+      "reward_amount": 23.7,
+      "rr_ratio": 10.0,
+      "target": 102.71000000000001,
+      "rs_slope": 0.306,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.9% above 50 SMA",
+        "SMAs rising strongly (50:0.355, 200:0.235)",
+        "\ud83d\udd34 Revenue: 3Q avg -2.6% QoQ (-53.4% \u2192 6.8% \u2192 38.6%)",
+        "\ud83d\udd34 EPS: -12% YoY",
+        "\u26a0 Inventory building rapidly (16.1% QoQ - demand concern)",
+        "\u26a0 Volume heavier on down days (ratio 0.00 - distribution)",
+        "\u2713 Strong RS: 0.306 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 139,
+      "ticker": "VTRS",
+      "score": 65.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 18.62,
+      "breakout": null,
+      "risk_amount": 0.58,
+      "reward_amount": 5.76,
+      "rr_ratio": 10.0,
+      "target": 24.96,
+      "rs_slope": -0.024,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.5% above 50 SMA",
+        "SMAs rising strongly (50:0.317, 200:0.152)",
+        "\ud83d\udfe1 Revenue: 3Q avg 0.5% QoQ (-5.0% \u2192 6.8% \u2192 -0.2%)",
+        "\ud83d\udd34 EPS: -155% YoY",
+        "Inventory neutral (-2.6% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.64 - distribution)",
+        "Neutral RS: -0.024"
+      ]
+    },
+    {
+      "rank": 140,
+      "ticker": "CSWC",
+      "score": 65.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 22.68,
+      "breakout": 23.1,
+      "risk_amount": 0.7,
+      "reward_amount": 7.01,
+      "rr_ratio": 10.0,
+      "target": 30.11,
+      "rs_slope": 0.227,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.2% above 50 SMA",
+        "SMAs rising weakly",
+        "\ud83d\udfe1 50 SMA Breakout (low volume)",
+        "\ud83d\udd34 Revenue: 3Q avg -7.9% QoQ (-25.6% \u2192 0.2% \u2192 1.7%)",
+        "\ud83d\udd34 EPS: -25% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.88 - distribution)",
+        "\u2713 Strong RS: 0.227 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 141,
+      "ticker": "SCII",
+      "score": 64.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 9.99,
+      "breakout": null,
+      "risk_amount": 0.31,
+      "reward_amount": 3.09,
+      "rr_ratio": 10.0,
+      "target": 13.39,
+      "rs_slope": 0.121,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 0.8% above 50 SMA",
+        "SMAs rising moderately",
+        "\ud83d\udd34 Revenue data unavailable",
+        "\u2713 Volume heavier on up days (0.8M vs 0.3M, ratio 2.44)",
+        "\u2713 Strong RS: 0.121 (outperforming SPY)",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($3.09 upside, $0.31 risk)",
+        "\ud83d\udfe2 At 52W high: 0.0% from high (pivot zone)"
+      ]
+    },
+    {
+      "rank": 142,
+      "ticker": "SWBI",
+      "score": 64.5,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 14.73,
+      "breakout": null,
+      "risk_amount": 1.43,
+      "reward_amount": 4.85,
+      "rr_ratio": 3.39,
+      "target": 21.009999999999998,
+      "rs_slope": 0.124,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.6% above 50 SMA",
+        "SMAs rising strongly (50:0.283, 200:0.149)",
+        "\ud83d\udd34 Revenue: Recent decline -36.9% QoQ (3Q avg: 1.1%, PENALTY)",
+        "\ud83d\udfe2 EPS: +175% YoY (strong earnings)",
+        "\u26a0 Inventory building rapidly (15.6% QoQ - demand concern)",
+        "Volume pattern neutral (ratio 0.93)",
+        "\u2713 Strong RS: 0.124 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 143,
+      "ticker": "ERIE",
+      "score": 64.4,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 259.84,
+      "breakout": null,
+      "risk_amount": 8.04,
+      "reward_amount": 80.36,
+      "rr_ratio": 10.0,
+      "target": 348.24,
+      "rs_slope": 0.082,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 3.4% above 50 SMA",
+        "SMAs rising strongly (50:0.320, 200:0.005)",
+        "\ud83d\udd34 Revenue: Recent decline -2.0% QoQ (3Q avg: 91.5%, PENALTY)",
+        "\ud83d\udd34 EPS: -1% YoY",
+        "\u26a0 Volume heavier on down days (ratio 0.00 - distribution)",
+        "Positive RS: 0.082",
+        "\ud83d\udfe2 Outstanding R/R: 10.0:1 ($80.36 upside, $8.04 risk)"
+      ]
+    },
+    {
+      "rank": 144,
+      "ticker": "GSAT",
+      "score": 64.0,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 83.58,
+      "breakout": null,
+      "risk_amount": 2.59,
+      "reward_amount": 25.85,
+      "rr_ratio": 10.0,
+      "target": 112.02000000000001,
+      "rs_slope": 0.125,
+      "volume_ratio": null,
+      "reasons": [
+        "Weak Stage 2: 1.7% above 50 SMA",
+        "SMAs rising strongly (50:0.095, 200:0.173)",
+        "\ud83d\udd34 Revenue: 3Q avg -0.2% QoQ (-2.6% \u2192 -7.6% \u2192 9.5%)",
+        "\ud83d\udd34 EPS: -1300% YoY",
+        "Inventory neutral (2.4% QoQ)",
+        "\u26a0 Volume heavier on down days (ratio 0.47 - distribution)",
+        "\u2713 Strong RS: 0.125 (outperforming SPY)"
+      ]
+    },
+    {
+      "rank": 145,
+      "ticker": "ABSI",
+      "score": 63.8,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 9.6,
+      "breakout": null,
+      "risk_amount": 0.93,
+      "reward_amount": 3.16,
+      "rr_ratio": 3.41,
+      "target": 13.69,
+      "rs_slope": 2.127,
+      "volume_ratio": null,
+      "reasons": [
+        "Good Stage 2: 8.5% above 50 SMA",
+        "SMAs rising strongly (50:0.062, 200:0.483)",
+        "\ud83d\udd34 Revenue: Recent decline -4.4% QoQ (3Q avg: -7.8%, PENALTY)",
+        "\ud83d\udfe1 EPS: +5% YoY",
+        "Volume pattern neutral (ratio 0.92)",
+        "\u2713 Strong RS: 2.127 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.4:1 ($3.16 upside)"
+      ]
+    },
+    {
+      "rank": 146,
+      "ticker": "UPBD",
+      "score": 63.7,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 28.6,
+      "breakout": null,
+      "risk_amount": 3.18,
+      "reward_amount": 9.53,
+      "rr_ratio": 3.0,
+      "target": 41.31,
+      "rs_slope": 1.428,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 41.4% above 50 SMA",
+        "SMAs rising strongly (50:1.155, 200:0.236)",
+        "\u26a0 Over-extended: 41.4% above 50 SMA",
+        "\ud83d\udd34 Revenue: Recent decline -4.6% QoQ (3Q avg: 0.0%, PENALTY)",
+        "\ud83d\udfe2 EPS: +42% YoY",
+        "\u2713 Inventory drawing (-12.9% QoQ - strong demand)",
+        "Volume pattern neutral (ratio 1.00)"
+      ]
+    },
+    {
+      "rank": 147,
+      "ticker": "SEPN",
+      "score": 62.3,
+      "phase": 2,
+      "entry_quality": "Good",
+      "stop_loss": 43.7,
+      "breakout": null,
+      "risk_amount": 4.64,
+      "reward_amount": 14.5,
+      "rr_ratio": 3.13,
+      "target": 62.84,
+      "rs_slope": 1.406,
+      "volume_ratio": null,
+      "reasons": [
+        "Strong Stage 2: 12.2% above 50 SMA",
+        "SMAs rising strongly (50:0.343, 200:0.277)",
+        "\ud83d\udd34 Revenue: Recent decline -29.4% QoQ (3Q avg: -6.2%, PENALTY)",
+        "\ud83d\udd34 EPS: -417% YoY",
+        "\u2713 Volume heavier on up days (0.4M vs 0.3M, ratio 1.36)",
+        "\u2713 Strong RS: 1.406 (outperforming SPY)",
+        "\ud83d\udfe2 Good R/R: 3.1:1 ($14.50 upside)"
+      ]
+    }
+  ],
+  "sells": [
+    {
+      "rank": 1,
+      "ticker": "ADBE",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 237.02
+    },
+    {
+      "rank": 2,
+      "ticker": "AKTS",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 16.64
+    },
+    {
+      "rank": 3,
+      "ticker": "ALKT",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.72
+    },
+    {
+      "rank": 4,
+      "ticker": "BBSI",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 31.16
+    },
+    {
+      "rank": 5,
+      "ticker": "BELFB",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 222.41
+    },
+    {
+      "rank": 6,
+      "ticker": "BHF",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 43.72
+    },
+    {
+      "rank": 7,
+      "ticker": "CEG",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 261.3
+    },
+    {
+      "rank": 8,
+      "ticker": "COLB",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 28.97
+    },
+    {
+      "rank": 9,
+      "ticker": "CYTK",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 59.3
+    },
+    {
+      "rank": 10,
+      "ticker": "EFSC",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 59.94
+    },
+    {
+      "rank": 11,
+      "ticker": "FHB",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 24.15
+    },
+    {
+      "rank": 12,
+      "ticker": "FRME",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 39.08
+    },
+    {
+      "rank": 13,
+      "ticker": "FRST",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 14.52
+    },
+    {
+      "rank": 14,
+      "ticker": "FSBC",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 42.78
+    },
+    {
+      "rank": 15,
+      "ticker": "HFWA",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 27.4
+    },
+    {
+      "rank": 16,
+      "ticker": "HLNE",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 86.25
+    },
+    {
+      "rank": 17,
+      "ticker": "IDYA",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 31.73
+    },
+    {
+      "rank": 18,
+      "ticker": "IMKTA",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 81.75
+    },
+    {
+      "rank": 19,
+      "ticker": "LAKE",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.24
+    },
+    {
+      "rank": 20,
+      "ticker": "LE",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.15
+    },
+    {
+      "rank": 21,
+      "ticker": "LGIH",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 42.47
+    },
+    {
+      "rank": 22,
+      "ticker": "LINE",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 34.21
+    },
+    {
+      "rank": 23,
+      "ticker": "MPLT",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.49
+    },
+    {
+      "rank": 24,
+      "ticker": "MTRX",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.17
+    },
+    {
+      "rank": 25,
+      "ticker": "NRIM",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 23.48
+    },
+    {
+      "rank": 26,
+      "ticker": "OCFC",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 17.03
+    },
+    {
+      "rank": 27,
+      "ticker": "PCYO",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.48
+    },
+    {
+      "rank": 28,
+      "ticker": "PLAB",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 27.3
+    },
+    {
+      "rank": 29,
+      "ticker": "PWP",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.15
+    },
+    {
+      "rank": 30,
+      "ticker": "SPFI",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 41.94
+    },
+    {
+      "rank": 31,
+      "ticker": "SYM",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 38.11
+    },
+    {
+      "rank": 32,
+      "ticker": "UMBF",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 130.04
+    },
+    {
+      "rank": 33,
+      "ticker": "UPWK",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 8.83
+    },
+    {
+      "rank": 34,
+      "ticker": "WAFD",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 28.11
+    },
+    {
+      "rank": 35,
+      "ticker": "ZION",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 63.08
+    },
+    {
+      "rank": 36,
+      "ticker": "ZUMZ",
+      "score": 100,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.83
+    },
+    {
+      "rank": 37,
+      "ticker": "CLDX",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 29.56
+    },
+    {
+      "rank": 38,
+      "ticker": "CNL",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.27
+    },
+    {
+      "rank": 39,
+      "ticker": "EXE",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 87.48
+    },
+    {
+      "rank": 40,
+      "ticker": "FANG",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 187.35
+    },
+    {
+      "rank": 41,
+      "ticker": "GENB",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 12.66
+    },
+    {
+      "rank": 42,
+      "ticker": "IMNM",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 18.44
+    },
+    {
+      "rank": 43,
+      "ticker": "MNRO",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.01
+    },
+    {
+      "rank": 44,
+      "ticker": "NEXT",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 6.34
+    },
+    {
+      "rank": 45,
+      "ticker": "NN",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.14
+    },
+    {
+      "rank": 46,
+      "ticker": "RGNX",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.48
+    },
+    {
+      "rank": 47,
+      "ticker": "SHAZ",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 26.58
+    },
+    {
+      "rank": 48,
+      "ticker": "TIPT",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 17.19
+    },
+    {
+      "rank": 49,
+      "ticker": "WBTN",
+      "score": 95,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.29
+    },
+    {
+      "rank": 50,
+      "ticker": "BOKF",
+      "score": 92,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 125.2
+    },
+    {
+      "rank": 51,
+      "ticker": "DAKT",
+      "score": 92,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 18.65
+    },
+    {
+      "rank": 52,
+      "ticker": "AEBI",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.5
+    },
+    {
+      "rank": 53,
+      "ticker": "ANGO",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.78
+    },
+    {
+      "rank": 54,
+      "ticker": "BCBP",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 8.73
+    },
+    {
+      "rank": 55,
+      "ticker": "COCO",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 59.9
+    },
+    {
+      "rank": 56,
+      "ticker": "CORZ",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.37
+    },
+    {
+      "rank": 57,
+      "ticker": "CTNM",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.83
+    },
+    {
+      "rank": 58,
+      "ticker": "CV",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 6.48
+    },
+    {
+      "rank": 59,
+      "ticker": "DRVN",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.5
+    },
+    {
+      "rank": 60,
+      "ticker": "ESOA",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.18
+    },
+    {
+      "rank": 61,
+      "ticker": "EVCM",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.76
+    },
+    {
+      "rank": 62,
+      "ticker": "GWRS",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.3
+    },
+    {
+      "rank": 63,
+      "ticker": "IART",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.41
+    },
+    {
+      "rank": 64,
+      "ticker": "IMMX",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 8.08
+    },
+    {
+      "rank": 65,
+      "ticker": "JANX",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 14.29
+    },
+    {
+      "rank": 66,
+      "ticker": "JBHT",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 227.66
+    },
+    {
+      "rank": 67,
+      "ticker": "LPLA",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 296.53
+    },
+    {
+      "rank": 68,
+      "ticker": "MRTN",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 12.18
+    },
+    {
+      "rank": 69,
+      "ticker": "NMIH",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 39.82
+    },
+    {
+      "rank": 70,
+      "ticker": "OMDA",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 16.26
+    },
+    {
+      "rank": 71,
+      "ticker": "ONB",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 24.25
+    },
+    {
+      "rank": 72,
+      "ticker": "PESI",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.4
+    },
+    {
+      "rank": 73,
+      "ticker": "RFIL",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.37
+    },
+    {
+      "rank": 74,
+      "ticker": "RNA",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.69
+    },
+    {
+      "rank": 75,
+      "ticker": "ROCK",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 34.34
+    },
+    {
+      "rank": 76,
+      "ticker": "SAMG",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.28
+    },
+    {
+      "rank": 77,
+      "ticker": "SCHL",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 37.89
+    },
+    {
+      "rank": 78,
+      "ticker": "SLM",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 18.4
+    },
+    {
+      "rank": 79,
+      "ticker": "SVCO",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.0
+    },
+    {
+      "rank": 80,
+      "ticker": "TBBK",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 47.9
+    },
+    {
+      "rank": 81,
+      "ticker": "TH",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.84
+    },
+    {
+      "rank": 82,
+      "ticker": "TMUS",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 161.03
+    },
+    {
+      "rank": 83,
+      "ticker": "UCTT",
+      "score": 90,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 48.02
+    },
+    {
+      "rank": 84,
+      "ticker": "ASTE",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 38.2
+    },
+    {
+      "rank": 85,
+      "ticker": "ASTH",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 34.09
+    },
+    {
+      "rank": 86,
+      "ticker": "AURA",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 6.87
+    },
+    {
+      "rank": 87,
+      "ticker": "BAFN",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 6.02
+    },
+    {
+      "rank": 88,
+      "ticker": "CGEM",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 12.52
+    },
+    {
+      "rank": 89,
+      "ticker": "ELE",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 15.11
+    },
+    {
+      "rank": 90,
+      "ticker": "FRPH",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 18.76
+    },
+    {
+      "rank": 91,
+      "ticker": "GBFH",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 15.78
+    },
+    {
+      "rank": 92,
+      "ticker": "GIII",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 29.86
+    },
+    {
+      "rank": 93,
+      "ticker": "GLPI",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 37.74
+    },
+    {
+      "rank": 94,
+      "ticker": "HNRG",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.03
+    },
+    {
+      "rank": 95,
+      "ticker": "IDCC",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 297.13
+    },
+    {
+      "rank": 96,
+      "ticker": "INNV",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 9.28
+    },
+    {
+      "rank": 97,
+      "ticker": "INVA",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 19.87
+    },
+    {
+      "rank": 98,
+      "ticker": "LFUS",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 390.01
+    },
+    {
+      "rank": 99,
+      "ticker": "LWAY",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 21.05
+    },
+    {
+      "rank": 100,
+      "ticker": "MPAA",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 8.99
+    },
+    {
+      "rank": 101,
+      "ticker": "NRIX",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 19.42
+    },
+    {
+      "rank": 102,
+      "ticker": "PPHC",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.23
+    },
+    {
+      "rank": 103,
+      "ticker": "PTCT",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 62.24
+    },
+    {
+      "rank": 104,
+      "ticker": "REAX",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 12.77
+    },
+    {
+      "rank": 105,
+      "ticker": "SHEN",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.02
+    },
+    {
+      "rank": 106,
+      "ticker": "VNOM",
+      "score": 85,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 42.37
+    },
+    {
+      "rank": 107,
+      "ticker": "ROST",
+      "score": 82,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 223.64
+    },
+    {
+      "rank": 108,
+      "ticker": "ADTN",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 5.73
+    },
+    {
+      "rank": 109,
+      "ticker": "AVO",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.56
+    },
+    {
+      "rank": 110,
+      "ticker": "BL",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 29.05
+    },
+    {
+      "rank": 111,
+      "ticker": "BLBD",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 54.87
+    },
+    {
+      "rank": 112,
+      "ticker": "BPOP",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 152.7
+    },
+    {
+      "rank": 113,
+      "ticker": "CRUS",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 113.25
+    },
+    {
+      "rank": 114,
+      "ticker": "FRNM",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 11.62
+    },
+    {
+      "rank": 115,
+      "ticker": "HLMN",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 7.73
+    },
+    {
+      "rank": 116,
+      "ticker": "HTLD",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 10.45
+    },
+    {
+      "rank": 117,
+      "ticker": "LIF",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 42.57
+    },
+    {
+      "rank": 118,
+      "ticker": "LOPE",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 134.69
+    },
+    {
+      "rank": 119,
+      "ticker": "OCUL",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 6.5
+    },
+    {
+      "rank": 120,
+      "ticker": "OLED",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 82.75
+    },
+    {
+      "rank": 121,
+      "ticker": "PEGA",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 32.42
+    },
+    {
+      "rank": 122,
+      "ticker": "PLXS",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 218.96
+    },
+    {
+      "rank": 123,
+      "ticker": "PZZA",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 19.1
+    },
+    {
+      "rank": 124,
+      "ticker": "SHOE",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 13.12
+    },
+    {
+      "rank": 125,
+      "ticker": "SOFI",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 14.83
+    },
+    {
+      "rank": 126,
+      "ticker": "THRM",
+      "score": 80,
+      "phase": 4,
+      "severity": "critical",
+      "breakdown_level": 29.81
+    },
+    {
+      "rank": 127,
+      "ticker": "CTRN",
+      "score": 77,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 45.06
+    },
+    {
+      "rank": 128,
+      "ticker": "MAMA",
+      "score": 77,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 12.29
+    },
+    {
+      "rank": 129,
+      "ticker": "SATA",
+      "score": 77,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 91.34
+    },
+    {
+      "rank": 130,
+      "ticker": "VLGEA",
+      "score": 77,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 41.24
+    },
+    {
+      "rank": 131,
+      "ticker": "XRAY",
+      "score": 77,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 8.98
+    },
+    {
+      "rank": 132,
+      "ticker": "AEIS",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 232.05
+    },
+    {
+      "rank": 133,
+      "ticker": "AGCC",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 13.13
+    },
+    {
+      "rank": 134,
+      "ticker": "AIP",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 19.52
+    },
+    {
+      "rank": 135,
+      "ticker": "ARLP",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 24.25
+    },
+    {
+      "rank": 136,
+      "ticker": "CASH",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 73.14
+    },
+    {
+      "rank": 137,
+      "ticker": "CCB",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 40.95
+    },
+    {
+      "rank": 138,
+      "ticker": "CENX",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 33.01
+    },
+    {
+      "rank": 139,
+      "ticker": "CLFD",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 30.0
+    },
+    {
+      "rank": 140,
+      "ticker": "DIOD",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 85.31
+    },
+    {
+      "rank": 141,
+      "ticker": "GAIN",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 14.54
+    },
+    {
+      "rank": 142,
+      "ticker": "GASS",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 8.0
+    },
+    {
+      "rank": 143,
+      "ticker": "GNTX",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 20.22
+    },
+    {
+      "rank": 144,
+      "ticker": "GSHD",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 46.8
+    },
+    {
+      "rank": 145,
+      "ticker": "JBSS",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 59.9
+    },
+    {
+      "rank": 146,
+      "ticker": "LGN",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 38.91
+    },
+    {
+      "rank": 147,
+      "ticker": "NMFC",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 6.72
+    },
+    {
+      "rank": 148,
+      "ticker": "NRDS",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 8.95
+    },
+    {
+      "rank": 149,
+      "ticker": "ON",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 71.26
+    },
+    {
+      "rank": 150,
+      "ticker": "PODD",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 142.15
+    },
+    {
+      "rank": 151,
+      "ticker": "POWI",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 44.94
+    },
+    {
+      "rank": 152,
+      "ticker": "PPC",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 28.47
+    },
+    {
+      "rank": 153,
+      "ticker": "QCOM",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 169.6
+    },
+    {
+      "rank": 154,
+      "ticker": "RAPP",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 26.29
+    },
+    {
+      "rank": 155,
+      "ticker": "SFD",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 18.61
+    },
+    {
+      "rank": 156,
+      "ticker": "SITM",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 158.75
+    },
+    {
+      "rank": 157,
+      "ticker": "SNEX",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 51.42
+    },
+    {
+      "rank": 158,
+      "ticker": "SSRM",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 28.07
+    },
+    {
+      "rank": 159,
+      "ticker": "STEP",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 44.71
+    },
+    {
+      "rank": 160,
+      "ticker": "UFPI",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 79.73
+    },
+    {
+      "rank": 161,
+      "ticker": "WFRD",
+      "score": 75,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 81.29
+    },
+    {
+      "rank": 162,
+      "ticker": "KRUS",
+      "score": 72,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 30.66
+    },
+    {
+      "rank": 163,
+      "ticker": "ACLS",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 109.54
+    },
+    {
+      "rank": 164,
+      "ticker": "ALGM",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 31.62
+    },
+    {
+      "rank": 165,
+      "ticker": "ALHC",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 7.45
+    },
+    {
+      "rank": 166,
+      "ticker": "AMSC",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 25.64
+    },
+    {
+      "rank": 167,
+      "ticker": "AMSF",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 20.82
+    },
+    {
+      "rank": 168,
+      "ticker": "BELFA",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 177.63
+    },
+    {
+      "rank": 169,
+      "ticker": "CELC",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 66.21
+    },
+    {
+      "rank": 170,
+      "ticker": "CLPT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 8.84
+    },
+    {
+      "rank": 171,
+      "ticker": "COGT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 31.08
+    },
+    {
+      "rank": 172,
+      "ticker": "GOOG",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 301.89
+    },
+    {
+      "rank": 173,
+      "ticker": "HAPN",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 15.02
+    },
+    {
+      "rank": 174,
+      "ticker": "INBX",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 84.22
+    },
+    {
+      "rank": 175,
+      "ticker": "INGN",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 6.13
+    },
+    {
+      "rank": 176,
+      "ticker": "IPX",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 13.8
+    },
+    {
+      "rank": 177,
+      "ticker": "KE",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 22.78
+    },
+    {
+      "rank": 178,
+      "ticker": "LAND",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 7.61
+    },
+    {
+      "rank": 179,
+      "ticker": "LKQ",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 19.8
+    },
+    {
+      "rank": 180,
+      "ticker": "LMAT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 78.77
+    },
+    {
+      "rank": 181,
+      "ticker": "MKSI",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 215.39
+    },
+    {
+      "rank": 182,
+      "ticker": "NNE",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 11.45
+    },
+    {
+      "rank": 183,
+      "ticker": "NTCT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 36.27
+    },
+    {
+      "rank": 184,
+      "ticker": "NXT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 82.44
+    },
+    {
+      "rank": 185,
+      "ticker": "OFIX",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 8.03
+    },
+    {
+      "rank": 186,
+      "ticker": "OMCL",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 35.28
+    },
+    {
+      "rank": 187,
+      "ticker": "PHAT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 6.05
+    },
+    {
+      "rank": 188,
+      "ticker": "POWL",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 163.01
+    },
+    {
+      "rank": 189,
+      "ticker": "QUBT",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 6.14
+    },
+    {
+      "rank": 190,
+      "ticker": "RUN",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 7.68
+    },
+    {
+      "rank": 191,
+      "ticker": "SAIA",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 335.9
+    },
+    {
+      "rank": 192,
+      "ticker": "STNE",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 8.88
+    },
+    {
+      "rank": 193,
+      "ticker": "WDC",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 333.82
+    },
+    {
+      "rank": 194,
+      "ticker": "WERN",
+      "score": 70,
+      "phase": 4,
+      "severity": "high",
+      "breakdown_level": 28.72
+    },
+    {
+      "rank": 195,
+      "ticker": "FISV",
+      "score": 67,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 53.63
+    },
+    {
+      "rank": 196,
+      "ticker": "GLXY",
+      "score": 67,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 15.03
+    },
+    {
+      "rank": 197,
+      "ticker": "NAVI",
+      "score": 67,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 7.38
+    },
+    {
+      "rank": 198,
+      "ticker": "NVDA",
+      "score": 67,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 184.58
+    },
+    {
+      "rank": 199,
+      "ticker": "AAOI",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 63.72
+    },
+    {
+      "rank": 200,
+      "ticker": "ADEA",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 18.57
+    },
+    {
+      "rank": 201,
+      "ticker": "AGMB",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 7.32
+    },
+    {
+      "rank": 202,
+      "ticker": "AGNC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 8.27
+    },
+    {
+      "rank": 203,
+      "ticker": "ALAB",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 249.65
+    },
+    {
+      "rank": 204,
+      "ticker": "ALGN",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 155.27
+    },
+    {
+      "rank": 205,
+      "ticker": "AMAT",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 385.35
+    },
+    {
+      "rank": 206,
+      "ticker": "ANDE",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 55.82
+    },
+    {
+      "rank": 207,
+      "ticker": "APLD",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 17.29
+    },
+    {
+      "rank": 208,
+      "ticker": "ATEC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 8.62
+    },
+    {
+      "rank": 209,
+      "ticker": "AVBP",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 14.79
+    },
+    {
+      "rank": 210,
+      "ticker": "AXSM",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 149.32
+    },
+    {
+      "rank": 211,
+      "ticker": "BCRX",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 7.81
+    },
+    {
+      "rank": 212,
+      "ticker": "BLZE",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 9.12
+    },
+    {
+      "rank": 213,
+      "ticker": "CALM",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 65.48
+    },
+    {
+      "rank": 214,
+      "ticker": "CG",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 38.85
+    },
+    {
+      "rank": 215,
+      "ticker": "COIN",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 139.52
+    },
+    {
+      "rank": 216,
+      "ticker": "CRMD",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 6.23
+    },
+    {
+      "rank": 217,
+      "ticker": "DASH",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 178.28
+    },
+    {
+      "rank": 218,
+      "ticker": "DKNG",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 19.06
+    },
+    {
+      "rank": 219,
+      "ticker": "EQIX",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 1007.05
+    },
+    {
+      "rank": 220,
+      "ticker": "FLY",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 20.06
+    },
+    {
+      "rank": 221,
+      "ticker": "GOOGL",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 304.86
+    },
+    {
+      "rank": 222,
+      "ticker": "HUBG",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 24.75
+    },
+    {
+      "rank": 223,
+      "ticker": "HWC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 66.61
+    },
+    {
+      "rank": 224,
+      "ticker": "INOD",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 43.69
+    },
+    {
+      "rank": 225,
+      "ticker": "INTC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 74.28
+    },
+    {
+      "rank": 226,
+      "ticker": "IPGP",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 70.53
+    },
+    {
+      "rank": 227,
+      "ticker": "KLIC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 72.42
+    },
+    {
+      "rank": 228,
+      "ticker": "KURA",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 8.79
+    },
+    {
+      "rank": 229,
+      "ticker": "LRCX",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 237.05
+    },
+    {
+      "rank": 230,
+      "ticker": "MLYS",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 17.68
+    },
+    {
+      "rank": 231,
+      "ticker": "MXL",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 63.48
+    },
+    {
+      "rank": 232,
+      "ticker": "MYRG",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 280.94
+    },
+    {
+      "rank": 233,
+      "ticker": "NMRK",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 11.26
+    },
+    {
+      "rank": 234,
+      "ticker": "ODFL",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 177.42
+    },
+    {
+      "rank": 235,
+      "ticker": "ORIC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 9.87
+    },
+    {
+      "rank": 236,
+      "ticker": "PAHC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 36.03
+    },
+    {
+      "rank": 237,
+      "ticker": "PRDO",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 30.0
+    },
+    {
+      "rank": 238,
+      "ticker": "RKLB",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 57.32
+    },
+    {
+      "rank": 239,
+      "ticker": "RUSHA",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 45.38
+    },
+    {
+      "rank": 240,
+      "ticker": "SFM",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 56.19
+    },
+    {
+      "rank": 241,
+      "ticker": "SMCI",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 30.38
+    },
+    {
+      "rank": 242,
+      "ticker": "SSYS",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 6.44
+    },
+    {
+      "rank": 243,
+      "ticker": "STRA",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 64.93
+    },
+    {
+      "rank": 244,
+      "ticker": "STRD",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 67.12
+    },
+    {
+      "rank": 245,
+      "ticker": "STRK",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 66.89
+    },
+    {
+      "rank": 246,
+      "ticker": "STRL",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 353.34
+    },
+    {
+      "rank": 247,
+      "ticker": "TRS",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 38.32
+    },
+    {
+      "rank": 248,
+      "ticker": "TTMI",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 82.97
+    },
+    {
+      "rank": 249,
+      "ticker": "VERA",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 29.94
+    },
+    {
+      "rank": 250,
+      "ticker": "WLFC",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 41.73
+    },
+    {
+      "rank": 251,
+      "ticker": "XPEL",
+      "score": 65,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 41.22
+    },
+    {
+      "rank": 252,
+      "ticker": "ACAD",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 19.08
+    },
+    {
+      "rank": 253,
+      "ticker": "AEP",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 126.35
+    },
+    {
+      "rank": 254,
+      "ticker": "ALNY",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 187.29
+    },
+    {
+      "rank": 255,
+      "ticker": "ANIP",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 71.27
+    },
+    {
+      "rank": 256,
+      "ticker": "ASTS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 36.79
+    },
+    {
+      "rank": 257,
+      "ticker": "AXTI",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 49.19
+    },
+    {
+      "rank": 258,
+      "ticker": "BAND",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 44.61
+    },
+    {
+      "rank": 259,
+      "ticker": "BCAX",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 12.42
+    },
+    {
+      "rank": 260,
+      "ticker": "CDNS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 321.24
+    },
+    {
+      "rank": 261,
+      "ticker": "CEVA",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 27.95
+    },
+    {
+      "rank": 262,
+      "ticker": "CGNX",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 53.46
+    },
+    {
+      "rank": 263,
+      "ticker": "CRWV",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 57.21
+    },
+    {
+      "rank": 264,
+      "ticker": "EXC",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 44.31
+    },
+    {
+      "rank": 265,
+      "ticker": "FCFS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 189.28
+    },
+    {
+      "rank": 266,
+      "ticker": "FORM",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 96.82
+    },
+    {
+      "rank": 267,
+      "ticker": "FSLY",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 20.74
+    },
+    {
+      "rank": 268,
+      "ticker": "GFS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 42.42
+    },
+    {
+      "rank": 269,
+      "ticker": "HLIT",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 10.44
+    },
+    {
+      "rank": 270,
+      "ticker": "HOOD",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 85.49
+    },
+    {
+      "rank": 271,
+      "ticker": "HSAI",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 13.56
+    },
+    {
+      "rank": 272,
+      "ticker": "IESC",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 213.94
+    },
+    {
+      "rank": 273,
+      "ticker": "IONS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 36.24
+    },
+    {
+      "rank": 274,
+      "ticker": "KLAC",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 157.27
+    },
+    {
+      "rank": 275,
+      "ticker": "KTOS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 36.09
+    },
+    {
+      "rank": 276,
+      "ticker": "LITE",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 720.33
+    },
+    {
+      "rank": 277,
+      "ticker": "LPTH",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 7.42
+    },
+    {
+      "rank": 278,
+      "ticker": "LYTS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 17.63
+    },
+    {
+      "rank": 279,
+      "ticker": "MAKO",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 7.86
+    },
+    {
+      "rank": 280,
+      "ticker": "MCHP",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 67.83
+    },
+    {
+      "rank": 281,
+      "ticker": "MELI",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 1625.11
+    },
+    {
+      "rank": 282,
+      "ticker": "MRAM",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 12.97
+    },
+    {
+      "rank": 283,
+      "ticker": "MRVL",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 191.28
+    },
+    {
+      "rank": 284,
+      "ticker": "MTSI",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 248.58
+    },
+    {
+      "rank": 285,
+      "ticker": "NPCE",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 11.12
+    },
+    {
+      "rank": 286,
+      "ticker": "NSSC",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 33.51
+    },
+    {
+      "rank": 287,
+      "ticker": "OCC",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 11.31
+    },
+    {
+      "rank": 288,
+      "ticker": "PDFS",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 40.51
+    },
+    {
+      "rank": 289,
+      "ticker": "PEP",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 135.37
+    },
+    {
+      "rank": 290,
+      "ticker": "PRAA",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 15.55
+    },
+    {
+      "rank": 291,
+      "ticker": "PSIX",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 41.43
+    },
+    {
+      "rank": 292,
+      "ticker": "RIOT",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 16.49
+    },
+    {
+      "rank": 293,
+      "ticker": "ROAD",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 81.8
+    },
+    {
+      "rank": 294,
+      "ticker": "SANM",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 168.43
+    },
+    {
+      "rank": 295,
+      "ticker": "SMTC",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 127.71
+    },
+    {
+      "rank": 296,
+      "ticker": "SNDK",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 133.17
+    },
+    {
+      "rank": 297,
+      "ticker": "SNDX",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 11.92
+    },
+    {
+      "rank": 298,
+      "ticker": "TRMB",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 57.79
+    },
+    {
+      "rank": 299,
+      "ticker": "VCYT",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 36.39
+    },
+    {
+      "rank": 300,
+      "ticker": "VECO",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 41.85
+    },
+    {
+      "rank": 301,
+      "ticker": "VIAV",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 33.42
+    },
+    {
+      "rank": 302,
+      "ticker": "VITL",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 9.08
+    },
+    {
+      "rank": 303,
+      "ticker": "Z",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 29.84
+    },
+    {
+      "rank": 304,
+      "ticker": "ZG",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 30.47
+    },
+    {
+      "rank": 305,
+      "ticker": "ZVRA",
+      "score": 60,
+      "phase": 4,
+      "severity": "medium",
+      "breakdown_level": 10.13
+    }
+  ]
+}

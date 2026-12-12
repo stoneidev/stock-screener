@@ -442,6 +442,23 @@
     "score": 113.4
   },
   {
+    "ticker": "TMP",
+    "signal_date": "2026-07-03",
+    "entry_date": "2026-07-06",
+    "entry_price": 94.12999725341797,
+    "exit_date": "2026-12-11",
+    "exit_price": 88.22,
+    "shares": 2.1247211923480402,
+    "cost_basis": 200.0,
+    "pnl": -12.557096411055872,
+    "pnl_pct": -6.278548205527934,
+    "exit_reason": "stop",
+    "status": "closed",
+    "stop_loss": 88.22,
+    "target": 116.26,
+    "score": 121.2
+  },
+  {
     "ticker": "HOFT",
     "signal_date": "2026-07-07",
     "entry_date": "2026-07-08",
