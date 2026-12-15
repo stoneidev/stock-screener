@@ -1190,6 +1190,23 @@
     "score": 116.9
   },
   {
+    "ticker": "CVX",
+    "signal_date": "2026-09-10",
+    "entry_date": "2026-09-11",
+    "entry_price": 212.02000427246094,
+    "exit_date": "2026-12-14",
+    "exit_price": 196.83,
+    "shares": 0.9433072161577057,
+    "cost_basis": 200.0,
+    "pnl": -14.328840643678772,
+    "pnl_pct": -7.164420321839382,
+    "exit_reason": "stop",
+    "status": "closed",
+    "stop_loss": 196.83,
+    "target": 277.72,
+    "score": 115.4
+  },
+  {
     "ticker": "SLDE",
     "signal_date": "2026-09-10",
     "entry_date": "2026-09-11",
