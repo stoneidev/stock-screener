@@ -1649,6 +1649,23 @@
     "score": 113.6
   },
   {
+    "ticker": "SMP",
+    "signal_date": "2026-11-10",
+    "entry_date": "2026-11-11",
+    "entry_price": 44.400001525878906,
+    "exit_date": "2026-12-15",
+    "exit_price": 40.19,
+    "shares": 4.504504349699816,
+    "cost_basis": 200.0,
+    "pnl": -18.963970185564403,
+    "pnl_pct": -9.481985092782208,
+    "exit_reason": "stop",
+    "status": "closed",
+    "stop_loss": 40.19,
+    "target": 58.059999999999995,
+    "score": 111.8
+  },
+  {
     "ticker": "ELF",
     "signal_date": "2026-11-12",
     "entry_date": "2026-11-13",
