@@ -1,14 +1,8 @@
 {
   "data": {
     "ticker": "ECC",
-    "fetch_date": "2026-08-18T13:16:01.873737",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 63931391.0
-    },
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.455342
-    },
+    "fetch_date": "2026-12-16T06:06:57.941651",
     "inventory_breakdown_available": false
   },
-  "fetched_at": "2026-08-18T13:16:01.874129"
+  "fetched_at": "2026-12-16T06:06:57.941706"
 }
