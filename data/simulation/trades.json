@@ -1749,5 +1749,22 @@
     "stop_loss": 113.23,
     "target": 151.3,
     "score": 115.4
+  },
+  {
+    "ticker": "HNI",
+    "signal_date": "2026-12-04",
+    "entry_date": "2026-12-07",
+    "entry_price": 50.849998474121094,
+    "exit_date": "2026-12-17",
+    "exit_price": 47.16,
+    "shares": 3.9331367945229196,
+    "cost_basis": 200.0,
+    "pnl": -14.513268770299117,
+    "pnl_pct": -7.256634385149563,
+    "exit_reason": "stop",
+    "status": "closed",
+    "stop_loss": 47.16,
+    "target": 63.22,
+    "score": 110.5
   }
 ]
