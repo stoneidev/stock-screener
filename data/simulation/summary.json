@@ -1,12 +1,12 @@
 {
   "invested_capital": 24000.0,
-  "realized_pnl": 156.6151134388084,
-  "unrealized_pnl": 168.87501715210942,
-  "total_pnl": 325.49013059091783,
-  "total_return_pct": 1.3562088774621577,
-  "num_trades": 104,
-  "num_open": 16,
-  "win_rate": 11.538461538461538,
-  "avg_pnl": 1.5059145522962347,
-  "max_drawdown_pct": -2.1653335279117267
+  "realized_pnl": 146.55180278964121,
+  "unrealized_pnl": 162.1673136300891,
+  "total_pnl": 308.7191164197303,
+  "total_return_pct": 1.2863296517488763,
+  "num_trades": 105,
+  "num_open": 15,
+  "win_rate": 11.428571428571429,
+  "avg_pnl": 1.3957314551394402,
+  "max_drawdown_pct": -2.2072639889499235
 }
